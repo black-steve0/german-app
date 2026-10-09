@@ -1,0 +1,41 @@
+{
+  "A1": [
+    {
+      "before": "Wir",
+      "after": "aus Deutschland.",
+      "options": [
+        "kommen",
+        "kommt",
+        "komme"
+      ],
+      "answer": "kommen",
+      "en": "We come from Germany."
+    }
+  ],
+  "A2": [
+    {
+      "before": "Gestern",
+      "after": "ich ins Kino gegangen.",
+      "options": [
+        "bin",
+        "habe",
+        "war"
+      ],
+      "answer": "bin",
+      "en": "Yesterday I went to the cinema."
+    }
+  ],
+  "B1": [
+    {
+      "before": "Ich weiß nicht, ob er morgen",
+      "after": ".",
+      "options": [
+        "kommt",
+        "kommen",
+        "gekommen"
+      ],
+      "answer": "kommt",
+      "en": "I don't know if he's coming tomorrow."
+    }
+  ]
+}

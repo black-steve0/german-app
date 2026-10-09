@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>German Word Finder</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+
+    input {
+      width: 300px;
+      padding: 10px;
+      font-size: 18px;
+    }
+
+    #results {
+      margin-top: 20px;
+    }
+
+    .word {
+      display: flex;
+      gap: 15px;
+      margin: 8px 0;
+      font-size: 20px;
+    }
+
+    .level {
+      color: #666;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>German Word Finder</h1>
+
+  <input
+    id="search"
+    type="text"
+    placeholder="Type a German word..."
+  >
+
+  <div id="results"></div>
+
+  <script>
+    const words = [
+      { word: "Haus", level: "A1" },
+      { word: "Häuser", level: "A1" },
+      { word: "Haustür", level: "A2" },
+      { word: "Hausaufgabe", level: "A1" },
+      { word: "häufig", level: "B1" },
+      { word: "heute", level: "A1" },
+      { word: "helfen", level: "A1" },
+      { word: "Hilfe", level: "A1" },
+      { word: "Himmel", level: "A2" },
+      { word: "Hoffnung", level: "B1" }
+    ];
+
+    const search = document.getElementById("search");
+    const results = document.getElementById("results");
+
+    search.addEventListener("input", () => {
+      const query = search.value.toLowerCase().trim();
+
+      results.innerHTML = "";
+
+      if (!query) return;
+
+      const matches = words.filter(item =>
+        item.word.toLowerCase().includes(query)
+      );
+
+      matches.forEach(item => {
+        const div = document.createElement("div");
+        div.className = "word";
+
+        div.innerHTML = `
+          <span>${item.word}</span>
+          <span class="level">${item.level}</span>
+        `;
+
+        results.appendChild(div);
+      });
+    });
+  </script>
+
+</body>
+</html>

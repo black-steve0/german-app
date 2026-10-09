@@ -1,0 +1,5410 @@
+[
+    {
+        "id": "a1-0",
+        "lemma": "lieben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈliːbən/",
+        "definition_target": "to love, to have a strong affection for (someone or something)"
+    },
+    {
+        "id": "a1-1",
+        "lemma": "glücklich",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈɡlʏklɪç/",
+        "definition_target": "happy; both momentarily and generally in life"
+    },
+    {
+        "id": "a1-2",
+        "lemma": "bringen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈbrɪŋən/",
+        "definition_target": "to bring, to fetch, to take, to convey, to bear"
+    },
+    {
+        "id": "a1-3",
+        "lemma": "anfangen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈanˌfaŋən/",
+        "definition_target": "to begin; to commence"
+    },
+    {
+        "id": "a1-4",
+        "lemma": "das Reisebüro",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈʁaɪ̯zəbyˌʁoː]",
+        "definition_target": "travel agency"
+    },
+    {
+        "id": "a1-5",
+        "lemma": "der Familienstand",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[faˈmiːli̯ənˌʃtant]",
+        "definition_target": "marital status"
+    },
+    {
+        "id": "a1-6",
+        "lemma": "auch",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/aʊ̯x/",
+        "definition_target": "also, too, as well (in addition to whatever or whoever has previously been listed)"
+    },
+    {
+        "id": "a1-7",
+        "lemma": "immer",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈɪmɐ/",
+        "definition_target": "always\nat all times without exception"
+    },
+    {
+        "id": "a1-8",
+        "lemma": "empfehlen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ʔɛmˈpfeːlən/",
+        "definition_target": "to propose, to advise in favor of\n to recommend; to advocate .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and accusative ‘someone/something’]\n to demonstrate one’s merits, to approve oneself"
+    },
+    {
+        "id": "a1-9",
+        "lemma": "der Drucker",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈdʁʊkɐ/",
+        "definition_target": "agent noun of drucken; printer (person, especially male, who prints)"
+    },
+    {
+        "id": "a1-10",
+        "lemma": "fertig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈfɛrtɪç/",
+        "definition_target": "ready for use; done; fully prepared"
+    },
+    {
+        "id": "a1-11",
+        "lemma": "die Bank",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/baŋk/",
+        "definition_target": "bench (which people sit on); pew"
+    },
+    {
+        "id": "a1-12",
+        "lemma": "geboren",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "/ɡəˈboːʁən/",
+        "definition_target": "past participle of gebären"
+    },
+    {
+        "id": "a1-13",
+        "lemma": "wunderbar",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈvʊndəʁˌbaːʁ/",
+        "definition_target": "wonderful"
+    },
+    {
+        "id": "a1-14",
+        "lemma": "das Hähnchen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhɛːnçən/",
+        "definition_target": "diminutive of Hahn: little rooster, cock"
+    },
+    {
+        "id": "a1-15",
+        "lemma": "schreiben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃraɪ̯bən/",
+        "definition_target": "to write, to write out (use letters to make words and texts)"
+    },
+    {
+        "id": "a1-16",
+        "lemma": "draußen",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈdraʊ̯sən/",
+        "definition_target": "outside"
+    },
+    {
+        "id": "a1-17",
+        "lemma": "der Kuchen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkuːxən/",
+        "definition_target": "pie; cake; tart (foodstuff made of baked dough, other than bread)"
+    },
+    {
+        "id": "a1-18",
+        "lemma": "erlauben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ʔɛɐ̯ˈlaʊ̯bm̩]",
+        "definition_target": "to allow; to permit .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative]"
+    },
+    {
+        "id": "a1-19",
+        "lemma": "lernen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈlɛɐnən/",
+        "definition_target": "to learn, to acquire knowledge"
+    },
+    {
+        "id": "a1-20",
+        "lemma": "aussehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈaʊ̯sˌzeː.ən/",
+        "definition_target": "to look, seem .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with adjective ‘in a given state’ or wie (+ nominative) ‘like someone/something’]"
+    },
+    {
+        "id": "a1-21",
+        "lemma": "müde",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈmyːdə/",
+        "definition_target": "tired"
+    },
+    {
+        "id": "a1-22",
+        "lemma": "schicken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃɪkən/",
+        "definition_target": "to send, to dispatch"
+    },
+    {
+        "id": "a1-23",
+        "lemma": "schon",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ʃoːn/",
+        "definition_target": "already (happening rather early, continuing rather long)"
+    },
+    {
+        "id": "a1-24",
+        "lemma": "aufstehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔaufˌʃteːən/",
+        "definition_target": "to get up (move from a sitting or lying position to a standing position; to get up from bed) [auxiliary sein]"
+    },
+    {
+        "id": "a1-25",
+        "lemma": "das Lied",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈliːt/",
+        "definition_target": "song (musical composition sung with vocals or vocal lyrics)"
+    },
+    {
+        "id": "a1-26",
+        "lemma": "der Eintritt",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaɪ̯nˌtrɪt/",
+        "definition_target": "occurring; occurrence (the fact that something happens)"
+    },
+    {
+        "id": "a1-27",
+        "lemma": "der Anschluss",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈanʃlʊs/",
+        "definition_target": "connection, joining"
+    },
+    {
+        "id": "a1-29",
+        "lemma": "das Problem",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/pʁoˈbleːm/",
+        "definition_target": "problem"
+    },
+    {
+        "id": "a1-30",
+        "lemma": "der Kollege",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/kɔˈleːɡə/",
+        "definition_target": "colleague, coworker, workmate, fellow worker or member"
+    },
+    {
+        "id": "a1-31",
+        "lemma": "günstig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈɡʏnstɪç/",
+        "definition_target": "favourable, propitious, opportune"
+    },
+    {
+        "id": "a1-32",
+        "lemma": "der Verein",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fɛɐ̯ˈʔaɪ̯n/",
+        "definition_target": "association, club, society"
+    },
+    {
+        "id": "a1-33",
+        "lemma": "das Wetter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈvɛtɐ/",
+        "definition_target": "weather"
+    },
+    {
+        "id": "a1-34",
+        "lemma": "groß",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ɡʁoːs/",
+        "definition_target": "big, large, large-scale"
+    },
+    {
+        "id": "a1-35",
+        "lemma": "wichtig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈvɪçtɪç/",
+        "definition_target": "important, relevant, significant, weighty .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone’ or für (+ dative) ‘for something/to someone’]"
+    },
+    {
+        "id": "a1-36",
+        "lemma": "das Gemüse",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈmyːzə/",
+        "definition_target": "vegetable; vegetables (kinds of plants)"
+    },
+    {
+        "id": "a1-37",
+        "lemma": "das Fieber",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfiːbər/",
+        "definition_target": "fever (heightened body temperature)"
+    },
+    {
+        "id": "a1-38",
+        "lemma": "die Banane",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/baˈnaːnə/",
+        "definition_target": "banana (fruit or tree)"
+    },
+    {
+        "id": "a1-39",
+        "lemma": "ihr/ihm/ihn",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/iːɐ̯/ /iːm/ /iːn/",
+        "definition_target": "her/him/it; accusative and dative forms of personal pronouns"
+    },
+    {
+        "id": "a1-40",
+        "lemma": "der Vermieter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fɛɐ̯ˈmiːtɐ/",
+        "definition_target": "landlord (he who rents, lets)"
+    },
+    {
+        "id": "a1-41",
+        "lemma": "wie viel",
+        "cefr_level": "A1",
+        "pos": "Determiner",
+        "ipa": "/ˌviːˈfiːl/",
+        "definition_target": "how much; how many"
+    },
+    {
+        "id": "a1-42",
+        "lemma": "die Anzeige",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈanˌt͡saɪ̯ɡə/",
+        "definition_target": "advertisement, announcement"
+    },
+    {
+        "id": "a1-43",
+        "lemma": "spät",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ʃpɛːt/",
+        "definition_target": "late"
+    },
+    {
+        "id": "a1-44",
+        "lemma": "brauchen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈbʁaʊ̯xən/",
+        "definition_target": "to need, to be in need of, to require .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or  genitive ‘something/someone’]"
+    },
+    {
+        "id": "a1-45",
+        "lemma": "wiederholen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˌviːdɐˈhoːlən/",
+        "definition_target": "to repeat (to do or say again)"
+    },
+    {
+        "id": "a1-46",
+        "lemma": "die Maschine",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/maˈʃiːnə/",
+        "definition_target": "machine"
+    },
+    {
+        "id": "a1-48",
+        "lemma": "international",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ɪntəʁnatɪonal/",
+        "definition_target": "international"
+    },
+    {
+        "id": "a1-49",
+        "lemma": "der Geburtsort",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈbuːɐ̯t͡sˌʔɔʁt/",
+        "definition_target": "birthplace, place of birth"
+    },
+    {
+        "id": "a1-50",
+        "lemma": "die Reise",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʁaɪ̯zə/",
+        "definition_target": "journey, travel"
+    },
+    {
+        "id": "a1-51",
+        "lemma": "warten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈvartən/",
+        "definition_target": "to wait (for) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative)]"
+    },
+    {
+        "id": "a1-52",
+        "lemma": "die Wohnung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈvoːnʊŋ/",
+        "definition_target": "domicile; dwelling; lodging; abode; accommodation (any place someone lives in for a span of time longer than a holiday)"
+    },
+    {
+        "id": "a1-53",
+        "lemma": "das Kind",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/kɪnt/",
+        "definition_target": "kid; child (young person)"
+    },
+    {
+        "id": "a1-54",
+        "lemma": "daneben",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/danəbən/",
+        "definition_target": "next to it, next to that"
+    },
+    {
+        "id": "a1-55",
+        "lemma": "männlich",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈmɛnlɪç/",
+        "definition_target": "male"
+    },
+    {
+        "id": "a1-56",
+        "lemma": "(sich) freuen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈfʁɔʏ̯ən/",
+        "definition_target": "to gladden, to make glad, to make pleased"
+    },
+    {
+        "id": "a1-57",
+        "lemma": "kriegen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈkriːɡən/",
+        "definition_target": "to get"
+    },
+    {
+        "id": "a1-58",
+        "lemma": "ankreuzen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ankʁɔɪtsən/",
+        "definition_target": "to cross, check, checkmark, tick off (mark with a cross)"
+    },
+    {
+        "id": "a1-59",
+        "lemma": "der Familienname",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/famɪliːnnamə/",
+        "definition_target": "surname, family name, last name"
+    },
+    {
+        "id": "a1-60",
+        "lemma": "der Junge",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈjʊŋə/",
+        "definition_target": "boy"
+    },
+    {
+        "id": "a1-61",
+        "lemma": "sofort",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/zoˈfɔʁt/",
+        "definition_target": "immediately, at once"
+    },
+    {
+        "id": "a1-62",
+        "lemma": "bis",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/bɪs/",
+        "definition_target": "until"
+    },
+    {
+        "id": "a1-63",
+        "lemma": "der Lehrer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈleːrər/",
+        "definition_target": "agent noun of lehren: one who teaches, teacher, instructor, especially a school teacher"
+    },
+    {
+        "id": "a1-64",
+        "lemma": "der Jugendliche",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈjuːɡəntlɪçə/",
+        "definition_target": "female equivalent of Jugendlicher: female youth, female teenager, female adolescent"
+    },
+    {
+        "id": "a1-65",
+        "lemma": "Achtung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈʔaχtʊŋ(k)]",
+        "definition_target": "attention"
+    },
+    {
+        "id": "a1-66",
+        "lemma": "die Tasche",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈtaʃə/",
+        "definition_target": "bag"
+    },
+    {
+        "id": "a1-67",
+        "lemma": "der Arm",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/arm/",
+        "definition_target": "an arm"
+    },
+    {
+        "id": "a1-68",
+        "lemma": "bedeuten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/bəˈdɔɪ̯tn̩/",
+        "definition_target": "to imply, to mean, to signify, to indicate, to spell, to betoken"
+    },
+    {
+        "id": "a1-69",
+        "lemma": "besuchen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/bəˈzuːxn̩/",
+        "definition_target": "to visit, to see"
+    },
+    {
+        "id": "a1-70",
+        "lemma": "die Dame",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈdaːmə/",
+        "definition_target": "lady (woman of good breeding and manners)"
+    },
+    {
+        "id": "a1-71",
+        "lemma": "das Wiedersehen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈviːdɐˌzeː(ə)n/",
+        "definition_target": "reunion; seeing again; instance of seeing someone or each other again"
+    },
+    {
+        "id": "a1-72",
+        "lemma": "der Erwachsene",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɛɐ̯ˈvaksənə/",
+        "definition_target": "female equivalent of Erwachsener: female adult"
+    },
+    {
+        "id": "a1-73",
+        "lemma": "die Uhr",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/uːr/",
+        "definition_target": "hours, o'clock (indicates the time within a twelve- or twenty-four-hour period)"
+    },
+    {
+        "id": "a1-74",
+        "lemma": "man",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/man/",
+        "definition_target": "one, you, they (indefinite pronoun, referring to people at large; construed as a third-person singular)"
+    },
+    {
+        "id": "a1-75",
+        "lemma": "der Unterricht",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʊntɐˌʁɪçt/",
+        "definition_target": "lesson, class, instruction, education"
+    },
+    {
+        "id": "a1-76",
+        "lemma": "müssen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmʏsən/",
+        "definition_target": "to have to (do something); must; to be obliged (to do something); to need (to do something)."
+    },
+    {
+        "id": "a1-77",
+        "lemma": "wollen",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈvɔlən/",
+        "definition_target": "wool; woolen, woollen"
+    },
+    {
+        "id": "a1-78",
+        "lemma": "essen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈʔɛsn̩]",
+        "definition_target": "to eat"
+    },
+    {
+        "id": "a1-79",
+        "lemma": "fremd",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/fʁɛmt/",
+        "definition_target": "strange"
+    },
+    {
+        "id": "a1-80",
+        "lemma": "ohne",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/ˈoːnə/",
+        "definition_target": "without .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dass (+ clause) or zu (+ infinitive) ‘doing something’]"
+    },
+    {
+        "id": "a1-81",
+        "lemma": "zwischen",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/ˈtsvɪʃən/",
+        "definition_target": "between"
+    },
+    {
+        "id": "a1-82",
+        "lemma": "leider",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈlaɪ̯dɐ/",
+        "definition_target": "unfortunately"
+    },
+    {
+        "id": "a1-83",
+        "lemma": "nein",
+        "cefr_level": "A1",
+        "pos": "Interjection",
+        "ipa": "/naɪ̯n/",
+        "definition_target": "no"
+    },
+    {
+        "id": "a1-84",
+        "lemma": "tanzen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈtan(t)sən/",
+        "definition_target": "to dance"
+    },
+    {
+        "id": "a1-85",
+        "lemma": "das Licht",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/lɪçt/",
+        "definition_target": "light (electromagnetic radiation in the visible spectrum)"
+    },
+    {
+        "id": "a1-86",
+        "lemma": "eilig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈʔaɪ̯lɪç/",
+        "definition_target": "speedy, hasty"
+    },
+    {
+        "id": "a1-87",
+        "lemma": "der Reiseführer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈʁaɪ̯zəˌfyːʁɐ]",
+        "definition_target": "tourist guide, tour guide"
+    },
+    {
+        "id": "a1-88",
+        "lemma": "bisschen",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈbɪsçən/",
+        "definition_target": "(a) bit; (a) little"
+    },
+    {
+        "id": "a1-89",
+        "lemma": "der Eingang",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔaɪ̯nˌɡaŋ/",
+        "definition_target": "entrance (doorway or passageway into a building or other enclosed space)"
+    },
+    {
+        "id": "a1-90",
+        "lemma": "mitmachen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmɪtˌmaχən/",
+        "definition_target": "to take part, to participate, to join in .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with bei ‘participate in, join in on’]"
+    },
+    {
+        "id": "a1-91",
+        "lemma": "liegen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈliːɡən/",
+        "definition_target": "to lie (to be in a horizontal position)\n to lie down"
+    },
+    {
+        "id": "a1-92",
+        "lemma": "mögen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmøːɡən/",
+        "definition_target": "to like (something or someone)"
+    },
+    {
+        "id": "a1-93",
+        "lemma": "das Glück",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡlʏk/",
+        "definition_target": "happiness, joy, bliss (state or emotion)"
+    },
+    {
+        "id": "a1-94",
+        "lemma": "dein-",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/daɪ̯n/",
+        "definition_target": "genitive singular of du"
+    },
+    {
+        "id": "a1-95",
+        "lemma": "die Vorwahl",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/foʁvahl/",
+        "definition_target": "area code, prefix"
+    },
+    {
+        "id": "a1-96",
+        "lemma": "oft",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ɔft/",
+        "definition_target": "often"
+    },
+    {
+        "id": "a1-97",
+        "lemma": "also",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/ˈʔalzoː/",
+        "definition_target": "so, therefore"
+    },
+    {
+        "id": "a1-98",
+        "lemma": "Lieblings-",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/liːblɪŋs-/",
+        "definition_target": "genitive singular of Liebling"
+    },
+    {
+        "id": "a1-99",
+        "lemma": "lesen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈleːzn̩/",
+        "definition_target": "to read (to look at and understand symbols, words, or data)"
+    },
+    {
+        "id": "a1-100",
+        "lemma": "ein-",
+        "cefr_level": "A1",
+        "pos": "Prefix",
+        "ipa": "[ʔaɪ̯n]",
+        "definition_target": "generally indicating (concrete or abstract/metaphorical) motion into something"
+    },
+    {
+        "id": "a1-101",
+        "lemma": "der Dank",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/daŋk/",
+        "definition_target": "thanks, gratitude, appreciation"
+    },
+    {
+        "id": "a1-102",
+        "lemma": "der Glückwunsch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɡlʏkˌvʊnʃ/",
+        "definition_target": "congratulation"
+    },
+    {
+        "id": "a1-103",
+        "lemma": "mit",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/mɪt/",
+        "definition_target": "with (in the company of, alongside)"
+    },
+    {
+        "id": "a1-104",
+        "lemma": "ab",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/ap/",
+        "definition_target": "beginning at that time or location; from"
+    },
+    {
+        "id": "a1-105",
+        "lemma": "ausmachen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔaʊ̯smaxn̩/",
+        "definition_target": "to turn off, switch off"
+    },
+    {
+        "id": "a1-106",
+        "lemma": "der Herr",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/hɛr/",
+        "definition_target": "man, gentleman"
+    },
+    {
+        "id": "a1-107",
+        "lemma": "der Ausländer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaʊ̯sˌlɛndɐ/",
+        "definition_target": "foreigner; foreign national, regardless of descent"
+    },
+    {
+        "id": "a1-108",
+        "lemma": "früher",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/fʁyhəʁ/",
+        "definition_target": "comparative degree of früh: earlier"
+    },
+    {
+        "id": "a1-109",
+        "lemma": "sagen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/zaːɡən/",
+        "definition_target": "to say (to pronounce; communicate verbally)"
+    },
+    {
+        "id": "a1-110",
+        "lemma": "nie",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/niː/",
+        "definition_target": "never, never at all (referring to an indefinite period of time)"
+    },
+    {
+        "id": "a1-111",
+        "lemma": "das Geburtsjahr",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈbuːɐ̯t͡sjaːɐ̯/",
+        "definition_target": "year of birth"
+    },
+    {
+        "id": "a1-112",
+        "lemma": "die Größe",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɡʁøːsə/",
+        "definition_target": "size, height"
+    },
+    {
+        "id": "a1-113",
+        "lemma": "das Thema",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈteːma/",
+        "definition_target": "topic, subject, issue"
+    },
+    {
+        "id": "a1-114",
+        "lemma": "mehr",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/meːɐ̯/",
+        "definition_target": "something more"
+    },
+    {
+        "id": "a1-115",
+        "lemma": "die Party",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈpaːɐ̯ti/",
+        "definition_target": "party (social gathering)"
+    },
+    {
+        "id": "a1-116",
+        "lemma": "welch-",
+        "cefr_level": "A1",
+        "pos": "Determiner",
+        "ipa": "/vɛlç/",
+        "definition_target": "what"
+    },
+    {
+        "id": "a1-117",
+        "lemma": "der Schüler",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃyːlɐ/",
+        "definition_target": "pupil, student, schoolboy"
+    },
+    {
+        "id": "a1-118",
+        "lemma": "der Fußball",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfuːsˌbal/",
+        "definition_target": "soccer; association football"
+    },
+    {
+        "id": "a1-119",
+        "lemma": "entschuldigen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ɛntˈʃʊldɪɡən/",
+        "definition_target": "to excuse (something or  someone)"
+    },
+    {
+        "id": "a1-120",
+        "lemma": "das Taxi",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈtaksi/",
+        "definition_target": "taxi, cab"
+    },
+    {
+        "id": "a1-121",
+        "lemma": "die Hand",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/hant/",
+        "definition_target": "hand"
+    },
+    {
+        "id": "a1-122",
+        "lemma": "heiraten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈhaɪ̯ˌraːtən/",
+        "definition_target": "to marry; to get married"
+    },
+    {
+        "id": "a1-123",
+        "lemma": "die Kleidung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈklaɪ̯dʊŋ/",
+        "definition_target": "clothing; apparel"
+    },
+    {
+        "id": "a1-124",
+        "lemma": "der Aufzug",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔaʊ̯ftsuːk/",
+        "definition_target": "verbal noun of aufziehen"
+    },
+    {
+        "id": "a1-125",
+        "lemma": "das Glas",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡlaːs/",
+        "definition_target": "glass"
+    },
+    {
+        "id": "a1-126",
+        "lemma": "der Ort",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɔʁt/",
+        "definition_target": "place; location; town or locality"
+    },
+    {
+        "id": "a1-127",
+        "lemma": "die Halbpension",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhalppaŋzi̯oːn/",
+        "definition_target": "half board"
+    },
+    {
+        "id": "a1-128",
+        "lemma": "halten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈhaltn̩/",
+        "definition_target": "to hold"
+    },
+    {
+        "id": "a1-129",
+        "lemma": "das Salz",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/zalt͡s/",
+        "definition_target": "salt, table salt, sal"
+    },
+    {
+        "id": "a1-130",
+        "lemma": "der Kugelschreiber",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkuːɡəlˌʃraɪ̯bər/",
+        "definition_target": "ballpoint pen, biro"
+    },
+    {
+        "id": "a1-131",
+        "lemma": "bald",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/balt/",
+        "definition_target": "soon (near in time)"
+    },
+    {
+        "id": "a1-132",
+        "lemma": "allein",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/(ʔ)aˈlaɪn/",
+        "definition_target": "alone"
+    },
+    {
+        "id": "a1-133",
+        "lemma": "der Anruf",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈanʁuːf/",
+        "definition_target": "a call upon, an appeal (e.g., to gods, a court, etc.)"
+    },
+    {
+        "id": "a1-134",
+        "lemma": "telefonieren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/telefoˈniːʁən/",
+        "definition_target": "to have a telephone call .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘with someone’]"
+    },
+    {
+        "id": "a1-135",
+        "lemma": "herzlich",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈhɛʁt͡s.lɪç/",
+        "definition_target": "warm, warmhearted, friendly, affectionate, cordial"
+    },
+    {
+        "id": "a1-136",
+        "lemma": "der Termin",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/tɛʁˈmiːn/",
+        "definition_target": "date (day on which a certain event takes place)"
+    },
+    {
+        "id": "a1-137",
+        "lemma": "aus sein",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/aʊ̯s zaɪ̯n/",
+        "definition_target": "to be switched off; to be over"
+    },
+    {
+        "id": "a1-138",
+        "lemma": "der Anfang",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔanfaŋ/",
+        "definition_target": "start, beginning, origin (spatially or temporally)"
+    },
+    {
+        "id": "a1-139",
+        "lemma": "durch",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/dʊʁç/",
+        "definition_target": "by means of; by; through"
+    },
+    {
+        "id": "a1-140",
+        "lemma": "hoch",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/hoːx/",
+        "definition_target": "high, tall"
+    },
+    {
+        "id": "a1-141",
+        "lemma": "wohnen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈvoːnən/",
+        "definition_target": "to live, reside, dwell (to remain or be settled permanently, or for a considerable time)"
+    },
+    {
+        "id": "a1-142",
+        "lemma": "und",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/ʊnt/",
+        "definition_target": "and"
+    },
+    {
+        "id": "a1-143",
+        "lemma": "verstehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/fərˈʃteːən/",
+        "definition_target": "to understand\nto hear and interpret"
+    },
+    {
+        "id": "a1-144",
+        "lemma": "das Bad",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/baːt/",
+        "definition_target": "bath"
+    },
+    {
+        "id": "a1-145",
+        "lemma": "das Internet",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɪntɐnɛt/",
+        "definition_target": "internet"
+    },
+    {
+        "id": "a1-146",
+        "lemma": "das Wiederhören",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈviːdɐˌhøːʁən/",
+        "definition_target": "hearing again; an instance of hearing someone’s or each other’s voice again"
+    },
+    {
+        "id": "a1-147",
+        "lemma": "die Haltestelle",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhaltəˌʃtɛlə/",
+        "definition_target": "stop (place to get on and off line buses or trams)"
+    },
+    {
+        "id": "a1-148",
+        "lemma": "aber",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/ˈaːbɐ/",
+        "definition_target": "but; however; though"
+    },
+    {
+        "id": "a1-149",
+        "lemma": "über",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/ˈyːbɐ/",
+        "definition_target": ".mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or dative] above, over"
+    },
+    {
+        "id": "a1-150",
+        "lemma": "der Anrufbeantworter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/TEST/",
+        "definition_target": "answering machine"
+    },
+    {
+        "id": "a1-151",
+        "lemma": "die Halle",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhalə/",
+        "definition_target": "hall (a spacious room, especially one with a specific function)"
+    },
+    {
+        "id": "a1-152",
+        "lemma": "feiern",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈfaɪ̯ɐn/",
+        "definition_target": "to celebrate; to party; applicable from the most solemn to the most revelrous forms"
+    },
+    {
+        "id": "a1-153",
+        "lemma": "mitbringen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmɪtˌbʁɪŋən/",
+        "definition_target": "to bring (along, with), to accompany"
+    },
+    {
+        "id": "a1-154",
+        "lemma": "die Schwester",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃvɛstɐ/",
+        "definition_target": "sister"
+    },
+    {
+        "id": "a1-155",
+        "lemma": "das Gewicht",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈvɪçt/",
+        "definition_target": "weight"
+    },
+    {
+        "id": "a1-156",
+        "lemma": "das Obst",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/oːpst/",
+        "definition_target": "fruit (food)"
+    },
+    {
+        "id": "a1-157",
+        "lemma": "der Moment",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/moˈmɛnt/",
+        "definition_target": "moment"
+    },
+    {
+        "id": "a1-158",
+        "lemma": "der Regen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈreːɡən/",
+        "definition_target": "rain"
+    },
+    {
+        "id": "a1-159",
+        "lemma": "einfach",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈʔaɪ̯nfax/",
+        "definition_target": "easy"
+    },
+    {
+        "id": "a1-160",
+        "lemma": "heißen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈhaɪ̯sən/",
+        "definition_target": "to have a name; to be named; to be called; but implying that one “owns” this name, not necessarily that one goes by it"
+    },
+    {
+        "id": "a1-161",
+        "lemma": "da",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/daː/",
+        "definition_target": "there"
+    },
+    {
+        "id": "a1-162",
+        "lemma": "das Flugzeug",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfluːktsɔʏ̯k/",
+        "definition_target": "aeroplane"
+    },
+    {
+        "id": "a1-163",
+        "lemma": "kochen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈkɔχən/",
+        "definition_target": "to cook, to prepare food (chiefly hot food for lunch or supper)"
+    },
+    {
+        "id": "a1-164",
+        "lemma": "geschlossen",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "/ɡəˈʃlɔsn̩/",
+        "definition_target": "past participle of schließen"
+    },
+    {
+        "id": "a1-165",
+        "lemma": "der/die Bekannte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/deːɐ̯/ /diː bəˈkantə/",
+        "definition_target": "acquaintance; a person you know"
+    },
+    {
+        "id": "a1-166",
+        "lemma": "es",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/ɛs/",
+        "definition_target": "Refers to a neuter noun (person, animal, thing or abstract)\nit, they"
+    },
+    {
+        "id": "a1-167",
+        "lemma": "schön",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ʃøːn/",
+        "definition_target": "beautiful, lovely, pretty, handsome"
+    },
+    {
+        "id": "a1-168",
+        "lemma": "die Sprache",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃpʁaːxə/",
+        "definition_target": "language (body of words, and set of methods of combining them)"
+    },
+    {
+        "id": "a1-169",
+        "lemma": "jung",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/jʊŋ(k)/",
+        "definition_target": "young"
+    },
+    {
+        "id": "a1-170",
+        "lemma": "das Essen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈʔɛsn̩]",
+        "definition_target": "gerund of essen; eating"
+    },
+    {
+        "id": "a1-171",
+        "lemma": "weit",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/vaɪ̯t/",
+        "definition_target": "wide"
+    },
+    {
+        "id": "a1-172",
+        "lemma": "vermieten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/fɛɐ̯ˈmiːtn̩/",
+        "definition_target": "to rent (to someone), to rent out"
+    },
+    {
+        "id": "a1-173",
+        "lemma": "geöffnet",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "/ɡəˈʔœfnət/",
+        "definition_target": "past participle of öffnen"
+    },
+    {
+        "id": "a1-174",
+        "lemma": "(sich) ausziehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔaʊ̯st͡siːən/",
+        "definition_target": "to move out, to vacate [auxiliary sein]"
+    },
+    {
+        "id": "a1-175",
+        "lemma": "zufrieden",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "[t͡suˈfʁiːdn̩]",
+        "definition_target": "satisfied, content, happy (with something)"
+    },
+    {
+        "id": "a1-176",
+        "lemma": "erzählen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ɛɐ̯ˈt͡sɛːlən/",
+        "definition_target": "to tell, to narrate, to recount .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘something’ and dative ‘to someone’]"
+    },
+    {
+        "id": "a1-177",
+        "lemma": "die Vorsicht",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfoːʁˌzɪçt/",
+        "definition_target": "caution, cautiousness"
+    },
+    {
+        "id": "a1-178",
+        "lemma": "mieten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmiːtn̩/",
+        "definition_target": "to hire, to rent"
+    },
+    {
+        "id": "a1-179",
+        "lemma": "denn",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/dɛn/",
+        "definition_target": "for; because; since"
+    },
+    {
+        "id": "a1-180",
+        "lemma": "beide",
+        "cefr_level": "A1",
+        "pos": "Determiner",
+        "ipa": "/ˈbaɪ̯də/",
+        "definition_target": "both"
+    },
+    {
+        "id": "a1-181",
+        "lemma": "zum Beispiel/z. B.",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/tsʊm baɪ̯ˈʃpiːl/ /t͡suː bəˈaː/",
+        "definition_target": "for example; e.g."
+    },
+    {
+        "id": "a1-182",
+        "lemma": "der Gruß",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡʁuːs/",
+        "definition_target": "greeting"
+    },
+    {
+        "id": "a1-183",
+        "lemma": "der Schrank",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʃʁaŋk/",
+        "definition_target": "cabinet (storage closet either separate from, or built into, a wall), or :\ncupboard (cabinet, often built into a wall, with shelves intended for storage)\nwardrobe, closet (cupboard or cabinet designed for storing clothes)\nbookcase (piece of furniture for the storage and display of books)"
+    },
+    {
+        "id": "a1-184",
+        "lemma": "zahlen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈtsaːln̩/",
+        "definition_target": "to pay .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘money, etc.’ and an (+ accusative) ‘to someone/something’]"
+    },
+    {
+        "id": "a1-185",
+        "lemma": "das Brot",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/bʁoːt/",
+        "definition_target": "bread"
+    },
+    {
+        "id": "a1-186",
+        "lemma": "richtig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈʁɪçtɪç/",
+        "definition_target": "correct, accurate, right"
+    },
+    {
+        "id": "a1-187",
+        "lemma": "der Geburtstag",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈbuːɐ̯t͡sˌtaːk/",
+        "definition_target": "birthday"
+    },
+    {
+        "id": "a1-188",
+        "lemma": "schwer",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ʃveːɐ̯/",
+        "definition_target": "heavy, weighty"
+    },
+    {
+        "id": "a1-189",
+        "lemma": "der Teil",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/taɪ̯l/",
+        "definition_target": "part, piece (of a whole, often in relation to living things or an abstract concept)"
+    },
+    {
+        "id": "a1-190",
+        "lemma": "anrufen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈʔanʁuːfɱ̩]",
+        "definition_target": "to call, to ring  .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or  dative or bei (+ dative) or in (+ dative) ]"
+    },
+    {
+        "id": "a1-191",
+        "lemma": "der Platz",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/plat͡s/",
+        "definition_target": "square, plaza, piazza"
+    },
+    {
+        "id": "a1-192",
+        "lemma": "der Ausweis",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔaʊ̯svaɪ̯s/",
+        "definition_target": "identity document; identity card, ID card (a card or badge showing the official identity of the bearer)"
+    },
+    {
+        "id": "a1-193",
+        "lemma": "(sich) treffen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈtʁɛfən/",
+        "definition_target": "to meet; to encounter"
+    },
+    {
+        "id": "a1-194",
+        "lemma": "das Ergebnis",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ɛɐ̯ˈɡeːpnɪs]",
+        "definition_target": "result, outcome, conclusion, finding, fruit, consequence, upshot, answer"
+    },
+    {
+        "id": "a1-195",
+        "lemma": "abholen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔaphoːln̩/",
+        "definition_target": "to collect, pick up or fetch someone or something"
+    },
+    {
+        "id": "a1-196",
+        "lemma": "der Empfänger",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɛmˈpfɛŋɐ/",
+        "definition_target": "agent noun of empfangen\n receiver\n receiver\n recipient"
+    },
+    {
+        "id": "a1-197",
+        "lemma": "die Frage",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfʁaːɡə/",
+        "definition_target": "question (interrogative sentence or phrase) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ accusative) ‘for someone’]"
+    },
+    {
+        "id": "a1-198",
+        "lemma": "der Film",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfɪlm/",
+        "definition_target": "film (a thin layer of some substance)"
+    },
+    {
+        "id": "a1-199",
+        "lemma": "der Großvater",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɡʁoːsfatɐ/",
+        "definition_target": "grandfather"
+    },
+    {
+        "id": "a1-200",
+        "lemma": "vor",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/foːr/",
+        "definition_target": "in front of, ahead of"
+    },
+    {
+        "id": "a1-201",
+        "lemma": "sitzen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈzɪtsn̩/",
+        "definition_target": "to sit; to perch [auxiliary haben or sein]"
+    },
+    {
+        "id": "a1-202",
+        "lemma": "sich kümmern",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/zɪç ˈkʏmɐn/",
+        "definition_target": "to take care of; to look after"
+    },
+    {
+        "id": "a1-203",
+        "lemma": "die Welt",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/vɛlt/",
+        "definition_target": "world"
+    },
+    {
+        "id": "a1-204",
+        "lemma": "bekommen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/bəˈkɔmən/",
+        "definition_target": "to receive; to get [auxiliary haben]"
+    },
+    {
+        "id": "a1-205",
+        "lemma": "gut",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ɡuːt/",
+        "definition_target": "good (acting in the interest of what is beneficial, ethical, or moral)"
+    },
+    {
+        "id": "a1-206",
+        "lemma": "unter",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/ˈʊntɐ/",
+        "definition_target": "under"
+    },
+    {
+        "id": "a1-207",
+        "lemma": "die Küche",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkʏçə/",
+        "definition_target": "kitchen (room)"
+    },
+    {
+        "id": "a1-208",
+        "lemma": "das Formular",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/foʁmʊlaʁ/",
+        "definition_target": "form (document to be filled)"
+    },
+    {
+        "id": "a1-209",
+        "lemma": "der Test",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/tɛst/",
+        "definition_target": "test"
+    },
+    {
+        "id": "a1-210",
+        "lemma": "zu sein",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/tsuː zaɪ̯n/",
+        "definition_target": "to be"
+    },
+    {
+        "id": "a1-211",
+        "lemma": "der Schalter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃaltɐ/",
+        "definition_target": "agent noun of schalten\nswitch (device to turn electric current on and off or direct its flow)\ninformation window, ticket window, box office (staffed cabin)\n a counter in a train station, bank, state office, or similar place where a cabin as above would normally be found (even if it happens not to be one)"
+    },
+    {
+        "id": "a1-212",
+        "lemma": "die Stadt",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʃtat/",
+        "definition_target": "city (a large settlement)"
+    },
+    {
+        "id": "a1-213",
+        "lemma": "der Kiosk",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkiːɔsk/",
+        "definition_target": "kiosk"
+    },
+    {
+        "id": "a1-214",
+        "lemma": "das Wort",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/vɔrt/",
+        "definition_target": "word as an isolated unit"
+    },
+    {
+        "id": "a1-215",
+        "lemma": "glauben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈɡlaʊ̯bən/",
+        "definition_target": "to believe something (to consider true)"
+    },
+    {
+        "id": "a1-216",
+        "lemma": "die Zigarette",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˌtsi(ː).ɡaˈʁɛ.tə/",
+        "definition_target": "cigarette"
+    },
+    {
+        "id": "a1-217",
+        "lemma": "der Zug",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/t͡suːk/",
+        "definition_target": "procession (larger group moving together along a common route)\ntrain (multiple vehicles one behind the other, particularly travelling on rails)"
+    },
+    {
+        "id": "a1-218",
+        "lemma": "trinken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈtʁɪŋkən/",
+        "definition_target": "to drink (to drink liquids (in bottles, glasses, etc.) by mouth)"
+    },
+    {
+        "id": "a1-219",
+        "lemma": "lustig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈlʊstɪç/",
+        "definition_target": "funny, humorous"
+    },
+    {
+        "id": "a1-220",
+        "lemma": "der Automat",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˌaʊ̯toˈmaːt/",
+        "definition_target": "automaton, machine"
+    },
+    {
+        "id": "a1-221",
+        "lemma": "die Blume",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbluːmə/",
+        "definition_target": "flower, blossom (colorful, conspicuous reproductive structure(s) of an angiosperm)"
+    },
+    {
+        "id": "a1-222",
+        "lemma": "das Kino",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkiːnoː/",
+        "definition_target": "cinema"
+    },
+    {
+        "id": "a1-223",
+        "lemma": "die Ansage",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈanzaːɡə/",
+        "definition_target": "announcement"
+    },
+    {
+        "id": "a1-224",
+        "lemma": "kosten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈkɔstən/",
+        "definition_target": "to cost"
+    },
+    {
+        "id": "a1-225",
+        "lemma": "teuer",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/tɔʏ̯ɐ/",
+        "definition_target": "expensive, dear (high in price)"
+    },
+    {
+        "id": "a1-226",
+        "lemma": "der Hund",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/hʊnt/",
+        "definition_target": "dog, hound"
+    },
+    {
+        "id": "a1-227",
+        "lemma": "der Name",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈnaːmə/",
+        "definition_target": "name (forename, Christian name, given name)"
+    },
+    {
+        "id": "a1-228",
+        "lemma": "arbeitslos",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈaʁbaɪ̯tsloːs/",
+        "definition_target": "unemployed (having no work despite being willing to work)"
+    },
+    {
+        "id": "a1-229",
+        "lemma": "bitter",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈbɪ.tɐ/",
+        "definition_target": "bitter"
+    },
+    {
+        "id": "a1-230",
+        "lemma": "(sich) duschen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈduːʃən/",
+        "definition_target": "to shower"
+    },
+    {
+        "id": "a1-231",
+        "lemma": "einmal",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈaɪ̯nmaːl/",
+        "definition_target": "once, one time (one and only one time)"
+    },
+    {
+        "id": "a1-232",
+        "lemma": "fliegen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈfliːɡn̩/",
+        "definition_target": "to fly; to travel by air [auxiliary sein]"
+    },
+    {
+        "id": "a1-233",
+        "lemma": "wer",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/veːr/",
+        "definition_target": "who (what person or people)"
+    },
+    {
+        "id": "a1-234",
+        "lemma": "tschüss",
+        "cefr_level": "A1",
+        "pos": "Interjection",
+        "ipa": "/t͡ʃʏs/",
+        "definition_target": "bye, cheers, ciao"
+    },
+    {
+        "id": "a1-235",
+        "lemma": "die Rezeption",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˌʁet͡sɛpˈt͡si̯oːn/",
+        "definition_target": "reception (desk of a hotel or office where guests are received)"
+    },
+    {
+        "id": "a1-236",
+        "lemma": "die Lebensmittel (pl.)",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈleːbənsmɪtl̩/",
+        "definition_target": "food; food products"
+    },
+    {
+        "id": "a1-237",
+        "lemma": "leicht",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/laɪ̯çt/",
+        "definition_target": "light (not heavy)"
+    },
+    {
+        "id": "a1-238",
+        "lemma": "öffnen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔœfnən/",
+        "definition_target": "to open (to make something accessible or allow for passage by moving from a shut position)"
+    },
+    {
+        "id": "a1-239",
+        "lemma": "krank",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/kʁaŋk/",
+        "definition_target": "ill, sick (in bad health)"
+    },
+    {
+        "id": "a1-240",
+        "lemma": "die Pommes frites (pl.)",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈpɔməs fʁɪt/",
+        "definition_target": "French fries; chips"
+    },
+    {
+        "id": "a1-241",
+        "lemma": "die Ehefrau",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈeːəˌfʁaʊ̯/",
+        "definition_target": "married woman, wife"
+    },
+    {
+        "id": "a1-242",
+        "lemma": "buchstabieren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˌbuːx.ʃtaˈbiː.rən/",
+        "definition_target": "to spell (name the letters of a word)"
+    },
+    {
+        "id": "a1-243",
+        "lemma": "das Brötchen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbʁøːtçən/",
+        "definition_target": "a bun, bread roll"
+    },
+    {
+        "id": "a1-244",
+        "lemma": "gehören",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ɡəˈhøːʁən/",
+        "definition_target": "to belong to, be the property of .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone/something’]"
+    },
+    {
+        "id": "a1-245",
+        "lemma": "können",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈkœnən/",
+        "definition_target": "to be able (to do or be something), to have the possibility of, can."
+    },
+    {
+        "id": "a1-246",
+        "lemma": "die Ecke",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɛkə/",
+        "definition_target": "corner, edge"
+    },
+    {
+        "id": "a1-247",
+        "lemma": "was",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/vas/",
+        "definition_target": "what"
+    },
+    {
+        "id": "a1-248",
+        "lemma": "der Mensch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/mɛnʃ/",
+        "definition_target": "human, human being, person, man"
+    },
+    {
+        "id": "a1-249",
+        "lemma": "der Durst",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/dʊʁst/",
+        "definition_target": "thirst"
+    },
+    {
+        "id": "a1-250",
+        "lemma": "helfen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈhɛlfn̩/",
+        "definition_target": "to help (someone); to assist; to aid .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and bei (+ dative) ‘with’]"
+    },
+    {
+        "id": "a1-251",
+        "lemma": "anklicken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈanˌklɪkn̩]",
+        "definition_target": "to click on (with a mouse)"
+    },
+    {
+        "id": "a1-252",
+        "lemma": "aussteigen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔaʊ̯sʃtaɪ̯ɡŋ̩/",
+        "definition_target": "to exit, get off"
+    },
+    {
+        "id": "a1-253",
+        "lemma": "sollen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈzɔlən/",
+        "definition_target": "should; to be obligated (to do something); ought; shall"
+    },
+    {
+        "id": "a1-254",
+        "lemma": "dies-",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "[ˈdiːs]",
+        "definition_target": "alternative form of dieses"
+    },
+    {
+        "id": "a1-255",
+        "lemma": "das Fleisch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/flaɪ̯ʃ/",
+        "definition_target": "flesh"
+    },
+    {
+        "id": "a1-256",
+        "lemma": "die Führung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfyːʁʊŋ/",
+        "definition_target": "lead"
+    },
+    {
+        "id": "a1-257",
+        "lemma": "falsch",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/falʃ/",
+        "definition_target": "false, unfactual, untrue"
+    },
+    {
+        "id": "a1-258",
+        "lemma": "studieren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ʃtuˈdiːrən/",
+        "definition_target": "to study at university or college level; to be a student (of)"
+    },
+    {
+        "id": "a1-259",
+        "lemma": "willkommen",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/vɪlˈkɔmən/",
+        "definition_target": "welcome (received with gladness)"
+    },
+    {
+        "id": "a1-260",
+        "lemma": "der Zoll",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/tsɔl/",
+        "definition_target": "custom (duty collected at the borders)"
+    },
+    {
+        "id": "a1-261",
+        "lemma": "reisen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈʁaɪ̯zn̩]",
+        "definition_target": "to travel"
+    },
+    {
+        "id": "a1-262",
+        "lemma": "dann",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/dan/",
+        "definition_target": "then, after that"
+    },
+    {
+        "id": "a1-263",
+        "lemma": "das Lokal",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/loˈkaːl/",
+        "definition_target": "A restaurant, especially when small and/or traditional; a pub that serves hot food; an inn."
+    },
+    {
+        "id": "a1-264",
+        "lemma": "baden",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈbaːdn̩/",
+        "definition_target": "to bathe, to give a bath to or have a bath."
+    },
+    {
+        "id": "a1-265",
+        "lemma": "der Blick",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[blɪk]",
+        "definition_target": "glance, look"
+    },
+    {
+        "id": "a1-266",
+        "lemma": "gleich",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ɡlaɪ̯ç/",
+        "definition_target": "equal"
+    },
+    {
+        "id": "a1-267",
+        "lemma": "die Kartoffel",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/kaʁˈtɔfəl/",
+        "definition_target": "potato"
+    },
+    {
+        "id": "a1-268",
+        "lemma": "die Abfahrt",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈapˌfaːrt/",
+        "definition_target": "departure (of a land or water vehicle)"
+    },
+    {
+        "id": "a1-269",
+        "lemma": "das Ende",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɛndə/",
+        "definition_target": "end, finish"
+    },
+    {
+        "id": "a1-270",
+        "lemma": "der Kaffee",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkafe/",
+        "definition_target": "coffee (beverage made by infusing coffee beans in hot water)"
+    },
+    {
+        "id": "a1-271",
+        "lemma": "nur",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/nuːɐ̯/",
+        "definition_target": "only, just, merely, simply"
+    },
+    {
+        "id": "a1-272",
+        "lemma": "gewinnen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ɡəˈvɪnən/",
+        "definition_target": "to win; to be victorious"
+    },
+    {
+        "id": "a1-273",
+        "lemma": "fernsehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈfɛʁnˌzeː.ən/",
+        "definition_target": "to watch television"
+    },
+    {
+        "id": "a1-274",
+        "lemma": "das Geld",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡɛlt/",
+        "definition_target": "money"
+    },
+    {
+        "id": "a1-275",
+        "lemma": "die S-Bahn",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɛsˌbaːn/",
+        "definition_target": "A commuter rail/metro system (generally overground) serving a metropolitan area or A train in such systems (S-train)"
+    },
+    {
+        "id": "a1-276",
+        "lemma": "die Birne",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbɪrnə/",
+        "definition_target": "pear"
+    },
+    {
+        "id": "a1-277",
+        "lemma": "nach",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/naːx/",
+        "definition_target": "after, past (later in time)"
+    },
+    {
+        "id": "a1-278",
+        "lemma": "der Mund",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/mʊnt/",
+        "definition_target": "mouth"
+    },
+    {
+        "id": "a1-279",
+        "lemma": "das Beispiel",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbaɪ̯ʃpiːl/",
+        "definition_target": "example"
+    },
+    {
+        "id": "a1-280",
+        "lemma": "hinten",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈhɪntən/",
+        "definition_target": "behind; in the back"
+    },
+    {
+        "id": "a1-281",
+        "lemma": "die Briefmarke",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈbʀiːfˌmaʁkə]",
+        "definition_target": "postage stamp"
+    },
+    {
+        "id": "a1-282",
+        "lemma": "der Tee",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/teː/",
+        "definition_target": "tea (drink made by infusing parts of a plant, especially leaves or buds of Camellia sinensis, in water)"
+    },
+    {
+        "id": "a1-283",
+        "lemma": "die Frau",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fʁaʊ̯/",
+        "definition_target": "woman (adult female human)"
+    },
+    {
+        "id": "a1-284",
+        "lemma": "automatisch",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/aʊtomatɪʃ/",
+        "definition_target": "automatic"
+    },
+    {
+        "id": "a1-285",
+        "lemma": "schlafen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈʃlaːfn̩]",
+        "definition_target": "to sleep"
+    },
+    {
+        "id": "a1-286",
+        "lemma": "heute",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈhɔʏ̯tə/",
+        "definition_target": "today"
+    },
+    {
+        "id": "a1-287",
+        "lemma": "das Konto",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkɔnto/",
+        "definition_target": "account"
+    },
+    {
+        "id": "a1-288",
+        "lemma": "das Feuer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfɔʏ̯ər/",
+        "definition_target": "fire (chemical process)"
+    },
+    {
+        "id": "a1-289",
+        "lemma": "bekannt",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "/bəˈkant/",
+        "definition_target": "past participle of bekennen"
+    },
+    {
+        "id": "a1-290",
+        "lemma": "der Arzt",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[aːɐ̯tst]",
+        "definition_target": "doctor, physician"
+    },
+    {
+        "id": "a1-291",
+        "lemma": "oben",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈʔoːbən/",
+        "definition_target": "above"
+    },
+    {
+        "id": "a1-292",
+        "lemma": "ruhig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈʁuː.ɪç/",
+        "definition_target": "quiet"
+    },
+    {
+        "id": "a1-293",
+        "lemma": "das Auto",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaʊ̯to/",
+        "definition_target": "car"
+    },
+    {
+        "id": "a1-294",
+        "lemma": "nichts",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "[nɪçt͡s]",
+        "definition_target": "nothing"
+    },
+    {
+        "id": "a1-295",
+        "lemma": "seit",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/zaɪ̯t/",
+        "definition_target": "since"
+    },
+    {
+        "id": "a1-296",
+        "lemma": "erklären",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ɛɐ̯ˈklɛːʁən/",
+        "definition_target": "to explain, to make clear .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone’]"
+    },
+    {
+        "id": "a1-297",
+        "lemma": "die Autobahn",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈʔaʊ̯toˌbaːn]",
+        "definition_target": "motorway , freeway , highway , expressway , controlled-access highway"
+    },
+    {
+        "id": "a1-298",
+        "lemma": "das Sofa",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈzoːfa/",
+        "definition_target": "sofa, couch (upholstered seat with a raised back and one or two raised ends, that accommodates at least two people)"
+    },
+    {
+        "id": "a1-299",
+        "lemma": "ja",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "[jäː]",
+        "definition_target": "obviously; certainly; of course; as you know; as is generally known (indicates and emphasises that one is expressing an established fact)"
+    },
+    {
+        "id": "a1-300",
+        "lemma": "meist-",
+        "cefr_level": "A1",
+        "pos": "Prefix",
+        "ipa": "/ˈmaɪ̯st-/",
+        "definition_target": "forms the superlative of past participles when this form is used to express frequency"
+    },
+    {
+        "id": "a1-301",
+        "lemma": "riechen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʁiːçn̩/",
+        "definition_target": "to smell (something); to sniff (something)"
+    },
+    {
+        "id": "a1-302",
+        "lemma": "kommen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈkɔmən/",
+        "definition_target": "to come; to arrive"
+    },
+    {
+        "id": "a1-303",
+        "lemma": "der Fahrer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfaːʁɐ/",
+        "definition_target": "agent noun of fahren; driver (person)"
+    },
+    {
+        "id": "a1-304",
+        "lemma": "das Getränk",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈtʁɛŋk/",
+        "definition_target": "drink, beverage (liquid for consumption)"
+    },
+    {
+        "id": "a1-305",
+        "lemma": "gerade",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ɡəˈraːdə/",
+        "definition_target": "even"
+    },
+    {
+        "id": "a1-306",
+        "lemma": "lieb-",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/liːp/",
+        "definition_target": "lovable; dear; darling; sweet; good-hearted; kind"
+    },
+    {
+        "id": "a1-307",
+        "lemma": "die Antwort",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈantvɔʁt/",
+        "definition_target": "answer"
+    },
+    {
+        "id": "a1-308",
+        "lemma": "die Speisekarte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈʃpaɪ̯zəˌkaʁtə]",
+        "definition_target": "menu"
+    },
+    {
+        "id": "a1-309",
+        "lemma": "die Hausfrau",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhaʊ̯sfʁaʊ/",
+        "definition_target": "housewife"
+    },
+    {
+        "id": "a1-310",
+        "lemma": "viel",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/fiːl/",
+        "definition_target": "much, a lot"
+    },
+    {
+        "id": "a1-311",
+        "lemma": "weiblich",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈvaɪ̯plɪç/",
+        "definition_target": "female"
+    },
+    {
+        "id": "a1-312",
+        "lemma": "der Computer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/kɔmˈpjuːtɐ/",
+        "definition_target": "computer (programmable electronic device that performs mathematical calculations, logical operations, and usually also data retrieval/storage)"
+    },
+    {
+        "id": "a1-313",
+        "lemma": "der Laden",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈlaːdən/",
+        "definition_target": "shop"
+    },
+    {
+        "id": "a1-314",
+        "lemma": "der Flughafen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfluːkˌhaːfɱ̩/",
+        "definition_target": "airport"
+    },
+    {
+        "id": "a1-315",
+        "lemma": "der Fehler",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfeːlɐ/",
+        "definition_target": "fault, error, mistake"
+    },
+    {
+        "id": "a1-316",
+        "lemma": "bezahlen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/bəˈtsaːlən/",
+        "definition_target": "to pay, give money"
+    },
+    {
+        "id": "a1-317",
+        "lemma": "die Tochter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈtɔx.tɐ/",
+        "definition_target": "daughter"
+    },
+    {
+        "id": "a1-318",
+        "lemma": "bleiben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈblaɪ̯bən/",
+        "definition_target": "to remain (to continue to be)"
+    },
+    {
+        "id": "a1-319",
+        "lemma": "wenig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈveːnɪç/",
+        "definition_target": "little, few (a small amount, a small number)"
+    },
+    {
+        "id": "a1-320",
+        "lemma": "die Aussage",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaʊ̯sˌzaːɡə/",
+        "definition_target": "proposition"
+    },
+    {
+        "id": "a1-321",
+        "lemma": "kulturell",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/kʊltʊʁəll/",
+        "definition_target": "cultural"
+    },
+    {
+        "id": "a1-322",
+        "lemma": "der Bahnsteig",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbaːnʃtaɪ̯k/",
+        "definition_target": "train platform"
+    },
+    {
+        "id": "a1-323",
+        "lemma": "dort",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/dɔʁt/",
+        "definition_target": "there, yonder"
+    },
+    {
+        "id": "a1-324",
+        "lemma": "das Buch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/buːx/",
+        "definition_target": "book (collection of sheets of paper bound together to hinge at one edge; long work fit for publication)"
+    },
+    {
+        "id": "a1-325",
+        "lemma": "die Treppe",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈtʁɛpə/",
+        "definition_target": "stairs"
+    },
+    {
+        "id": "a1-326",
+        "lemma": "die Praxis",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈpʁaksɪs/",
+        "definition_target": "practice, experience"
+    },
+    {
+        "id": "a1-327",
+        "lemma": "beginnen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/bəˈɡɪnən/",
+        "definition_target": "to begin; to commence; to be started"
+    },
+    {
+        "id": "a1-328",
+        "lemma": "der Kunde",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkʊndə/",
+        "definition_target": "customer, patron, client"
+    },
+    {
+        "id": "a1-329",
+        "lemma": "die Adresse",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/adʁəssə/",
+        "definition_target": "address"
+    },
+    {
+        "id": "a1-330",
+        "lemma": "sehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈzeː.ən/",
+        "definition_target": "to see; to have sight"
+    },
+    {
+        "id": "a1-331",
+        "lemma": "leben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈleːbən/",
+        "definition_target": "to live, to be alive"
+    },
+    {
+        "id": "a1-332",
+        "lemma": "unten",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈʊntn̩/",
+        "definition_target": "below"
+    },
+    {
+        "id": "a1-333",
+        "lemma": "(sich) vorstellen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈfoːɐ̯ʃtɛln̩]",
+        "definition_target": "to introduce (someone), to present"
+    },
+    {
+        "id": "a1-334",
+        "lemma": "gegen",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/ˈɡe.ɡən/",
+        "definition_target": "against"
+    },
+    {
+        "id": "a1-335",
+        "lemma": "zurzeit",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/tsʊrˈtsaɪt/",
+        "definition_target": "currently"
+    },
+    {
+        "id": "a1-336",
+        "lemma": "die Tomate",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/toˈmaːtə/",
+        "definition_target": "tomato (plant, fruit of this plant)"
+    },
+    {
+        "id": "a1-337",
+        "lemma": "danke",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈdaŋkə]",
+        "definition_target": "inflection of danken:\nfirst-person singular present\nfirst/third-person singular subjunctive I\nsingular imperative"
+    },
+    {
+        "id": "a1-338",
+        "lemma": "verdienen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/fɛɐ̯ˈdiːnən/",
+        "definition_target": "to make money, to earn .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ dative) ‘on’]"
+    },
+    {
+        "id": "a1-339",
+        "lemma": "das Foto",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfoːto/",
+        "definition_target": "photograph (picture created by projecting an image onto a photosensitive surface)"
+    },
+    {
+        "id": "a1-340",
+        "lemma": "der Apfel",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈapfəl/",
+        "definition_target": "apple (fruit)"
+    },
+    {
+        "id": "a1-341",
+        "lemma": "das Hobby",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhɔbi/",
+        "definition_target": "a hobby (activity)"
+    },
+    {
+        "id": "a1-342",
+        "lemma": "hören",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈhøːrən/",
+        "definition_target": "to hear (to perceive sounds (or a sound) through the ear)"
+    },
+    {
+        "id": "a1-343",
+        "lemma": "der Abflug",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔapfluːk/",
+        "definition_target": "take-off"
+    },
+    {
+        "id": "a1-344",
+        "lemma": "das Bier",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/biːɐ̯/",
+        "definition_target": "beer (alcoholic beverage fermented from starch material; a serving of this beverage)"
+    },
+    {
+        "id": "a1-345",
+        "lemma": "nicht",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/nɪçt/",
+        "definition_target": "not, non- (negates the meaning of a verb, adjective, or adverb)"
+    },
+    {
+        "id": "a1-346",
+        "lemma": "möchten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmœçtn̩/",
+        "definition_target": "first/third-person plural subjunctive II of mögen"
+    },
+    {
+        "id": "a1-347",
+        "lemma": "drucken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈdrʊkən/",
+        "definition_target": "to print"
+    },
+    {
+        "id": "a1-348",
+        "lemma": "der Garten",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɡaʁ.tən/",
+        "definition_target": "garden, yard (grounds at the front or back of a house)"
+    },
+    {
+        "id": "a1-349",
+        "lemma": "das Meer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/meːɐ̯/",
+        "definition_target": "sea"
+    },
+    {
+        "id": "a1-350",
+        "lemma": "kaufen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈkaʊ̯fn̩]",
+        "definition_target": "to buy, to purchase"
+    },
+    {
+        "id": "a1-351",
+        "lemma": "der Kurs",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[kʊʁs]",
+        "definition_target": "course (direction)"
+    },
+    {
+        "id": "a1-352",
+        "lemma": "normal",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/nɔrˈmaːl/",
+        "definition_target": "ordinary, normal"
+    },
+    {
+        "id": "a1-353",
+        "lemma": "an sein",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈan zaɪ̯n/",
+        "definition_target": "To be on, shortening of angeschaltet sein as well as of eingeschaltet sein, based on the current flow."
+    },
+    {
+        "id": "a1-354",
+        "lemma": "der Pass",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/pas/",
+        "definition_target": "pass, mountain pass"
+    },
+    {
+        "id": "a1-355",
+        "lemma": "langsam",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈlaŋzaːm/",
+        "definition_target": "slow (taking a long time to move or travel; not happening in a short time)"
+    },
+    {
+        "id": "a1-356",
+        "lemma": "der Job",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/dʒɔp/",
+        "definition_target": "job, position, employment"
+    },
+    {
+        "id": "a1-357",
+        "lemma": "der Raum",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʁaʊ̯m/",
+        "definition_target": "space"
+    },
+    {
+        "id": "a1-358",
+        "lemma": "der Verwandte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fɛɐ̯ˈvantə/",
+        "definition_target": "female equivalent of Verwandter: female relative"
+    },
+    {
+        "id": "a1-359",
+        "lemma": "gratulieren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ɡʁatuˈliːʁən/",
+        "definition_target": "to congratulate .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and zu (+ dative) ‘on an occasion, e.g. a birthday’]"
+    },
+    {
+        "id": "a1-360",
+        "lemma": "der Sohn",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/zoːn/",
+        "definition_target": "son"
+    },
+    {
+        "id": "a1-361",
+        "lemma": "das Mädchen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈmɛːtçən/",
+        "definition_target": "girl"
+    },
+    {
+        "id": "a1-362",
+        "lemma": "der Lkw",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/lkv/",
+        "definition_target": "alternative spelling of LKW"
+    },
+    {
+        "id": "a1-363",
+        "lemma": "kein",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/kaɪ̯n/",
+        "definition_target": "no; not a(n); not one; not any"
+    },
+    {
+        "id": "a1-364",
+        "lemma": "tun",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/tuːn/",
+        "definition_target": "To do (to perform or execute an action)."
+    },
+    {
+        "id": "a1-365",
+        "lemma": "lieber",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈliːbɐ/",
+        "definition_target": "comparative degree of lieb"
+    },
+    {
+        "id": "a1-366",
+        "lemma": "das Fahrrad",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfaːrˌra(ː)t/",
+        "definition_target": "bicycle"
+    },
+    {
+        "id": "a1-367",
+        "lemma": "(Kredit)-Karte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkʁeːdɪtˌkaʁtə/",
+        "definition_target": "credit card; card"
+    },
+    {
+        "id": "a1-368",
+        "lemma": "das Frühstück",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfʁyːʃtʏk/",
+        "definition_target": "breakfast"
+    },
+    {
+        "id": "a1-369",
+        "lemma": "der Verkäufer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fɛɐ̯ˈkɔɪ̯fɐ/",
+        "definition_target": "agent noun of verkaufen\nseller (one who sells something)\nsalesclerk, salesman, shop assistant, sales assistant, vendor (one whose profession is to sell things)"
+    },
+    {
+        "id": "a1-370",
+        "lemma": "einsteigen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔaɪ̯nʃtaɪ̯ɡŋ̩/",
+        "definition_target": "to get in or on .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with in (+ accusative) ‘a vehicle’]"
+    },
+    {
+        "id": "a1-371",
+        "lemma": "der Vorname",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈfoːɐ̯ˌnaːmə]",
+        "definition_target": "given name (name chosen for a child by its parents)"
+    },
+    {
+        "id": "a1-372",
+        "lemma": "der Kühlschrank",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkyːlˌʃʁaŋk/",
+        "definition_target": "refrigerator"
+    },
+    {
+        "id": "a1-373",
+        "lemma": "der Plan",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/plaːn/",
+        "definition_target": "project"
+    },
+    {
+        "id": "a1-374",
+        "lemma": "der Wein",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/vaɪ̯n/",
+        "definition_target": "wine"
+    },
+    {
+        "id": "a1-375",
+        "lemma": "wo",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/voː/",
+        "definition_target": "where (at what place)"
+    },
+    {
+        "id": "a1-376",
+        "lemma": "die Milch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/mɪlç/",
+        "definition_target": "milk (white liquid produced by female mammals for their young to consume)"
+    },
+    {
+        "id": "a1-377",
+        "lemma": "die Bitte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbɪtə/",
+        "definition_target": "request, plea"
+    },
+    {
+        "id": "a1-378",
+        "lemma": "haben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈhaːbən/",
+        "definition_target": "forms the perfect aspect (have) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with past participle]"
+    },
+    {
+        "id": "a1-379",
+        "lemma": "der Satz",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/zat͡s/",
+        "definition_target": "sentence"
+    },
+    {
+        "id": "a1-380",
+        "lemma": "danken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈdaŋkn̩]",
+        "definition_target": "to thank .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’]"
+    },
+    {
+        "id": "a1-381",
+        "lemma": "gern(e)",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈɡɛrnə/",
+        "definition_target": "alternative form of gern."
+    },
+    {
+        "id": "a1-382",
+        "lemma": "mitkommen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmɪtˌkɔmən/",
+        "definition_target": "to come with, to join and come along with (another person)"
+    },
+    {
+        "id": "a1-383",
+        "lemma": "die Bahn",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/baːn/",
+        "definition_target": "route, trail"
+    },
+    {
+        "id": "a1-384",
+        "lemma": "die Toilette",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/to̯aˈlɛtə/",
+        "definition_target": "toilet"
+    },
+    {
+        "id": "a1-385",
+        "lemma": "die Straße",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃtʁaːsə/",
+        "definition_target": "street; road (a way wide enough to be passable for vehicles, generally paved, in or outside a settlement)"
+    },
+    {
+        "id": "a1-386",
+        "lemma": "der Doktor",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈdɔktoːr/",
+        "definition_target": "doctor"
+    },
+    {
+        "id": "a1-387",
+        "lemma": "laufen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈlaʊ̯fən/",
+        "definition_target": "to walk; to jog; to run (to move on foot; either at a normal or an increased speed)"
+    },
+    {
+        "id": "a1-388",
+        "lemma": "der Bleistift",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈblaɪ̯ʃtɪft/",
+        "definition_target": "pencil (writing utensil with a graphite shaft)"
+    },
+    {
+        "id": "a1-389",
+        "lemma": "mitnehmen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmɪtˌneːmən/",
+        "definition_target": "to take with; to carry along"
+    },
+    {
+        "id": "a1-390",
+        "lemma": "das Leben",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈleːbən/",
+        "definition_target": "gerund of leben: living"
+    },
+    {
+        "id": "a1-391",
+        "lemma": "Feier-",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfa̯ɪɐ/",
+        "definition_target": "celebration"
+    },
+    {
+        "id": "a1-392",
+        "lemma": "der Sport",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʃpɔrt/",
+        "definition_target": "sport (athletic activity that uses physical skills competitively under a set of rules)"
+    },
+    {
+        "id": "a1-393",
+        "lemma": "wann",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/van/",
+        "definition_target": "when"
+    },
+    {
+        "id": "a1-394",
+        "lemma": "die Postleitzahl",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈpɔstlaɪ̯ttsaːl/",
+        "definition_target": "postal code"
+    },
+    {
+        "id": "a1-395",
+        "lemma": "das Geschäft",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈʃɛft/",
+        "definition_target": "shop; store"
+    },
+    {
+        "id": "a1-396",
+        "lemma": "sie",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/ziː/",
+        "definition_target": "she"
+    },
+    {
+        "id": "a1-397",
+        "lemma": "die Reparatur",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʁepaʁaˈtuːɐ̯/",
+        "definition_target": "repair, mending"
+    },
+    {
+        "id": "a1-398",
+        "lemma": "der Stock",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʃtɔk/",
+        "definition_target": "stick (solid, wooden, broken off twig or small branch mostly clear of leaves or smaller twigs)"
+    },
+    {
+        "id": "a1-399",
+        "lemma": "besser",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈbɛsɐ/",
+        "definition_target": "comparative degree of gut; better"
+    },
+    {
+        "id": "a1-400",
+        "lemma": "finden",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈfɪndn̩]",
+        "definition_target": "to find; to discover"
+    },
+    {
+        "id": "a1-401",
+        "lemma": "das Ei",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʔaɪ̯/",
+        "definition_target": "egg (all biological senses)"
+    },
+    {
+        "id": "a1-402",
+        "lemma": "die Sehenswürdigkeit",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈzeːənsˌvʏʁdɪçkaɪ̯t/",
+        "definition_target": "something worth seeing, a sight, tourist attraction"
+    },
+    {
+        "id": "a1-403",
+        "lemma": "das Bein",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/baɪ̯n/",
+        "definition_target": "leg of a person, animal, or object"
+    },
+    {
+        "id": "a1-404",
+        "lemma": "bitten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈbɪtn̩/",
+        "definition_target": "to ask, to beg, to plead, to bid, to request .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[ with accusative or bei (+ dative) ‘someone’, along with um (+ accusative) ‘for something, e.g. help, understanding, pardon, the next dance, etc.’; or  with accusative ‘someone’ and accusative ‘for something’; or with accusative ‘someone’, along with zu (+ infinitive) ‘to do something’ or dass (+ clause) ‘that someone do something’]"
+    },
+    {
+        "id": "a1-405",
+        "lemma": "das Handy",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhɛndi/",
+        "definition_target": "mobile phone, mobile, cell phone, phone (portable, wireless telephone)"
+    },
+    {
+        "id": "a1-406",
+        "lemma": "anbieten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔanbiːtn̩/",
+        "definition_target": "to offer, to provide .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and accusative ‘something’]"
+    },
+    {
+        "id": "a1-407",
+        "lemma": "die Oma",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈoːma/",
+        "definition_target": "grandma, granny, nan"
+    },
+    {
+        "id": "a1-408",
+        "lemma": "das Gespräch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈʃpʁɛːç/",
+        "definition_target": "conversation, chat, talk (conversing between people or parties, either for pleasure or for business)"
+    },
+    {
+        "id": "a1-409",
+        "lemma": "kurz",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/kʊʁt͡s/",
+        "definition_target": "short, quick, brief"
+    },
+    {
+        "id": "a1-410",
+        "lemma": "das Fax",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/faks/",
+        "definition_target": "fax (document received and printed by a fax machine)"
+    },
+    {
+        "id": "a1-411",
+        "lemma": "mein",
+        "cefr_level": "A1",
+        "pos": "Determiner",
+        "ipa": "/maɪ̯n/",
+        "definition_target": "my"
+    },
+    {
+        "id": "a1-412",
+        "lemma": "die Zeit",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[t͡saɪ̯t]",
+        "definition_target": "time (as a concept)"
+    },
+    {
+        "id": "a1-413",
+        "lemma": "Grad (Celsius)",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/gʁad cəlsɪʊs/",
+        "definition_target": "degree Celsius"
+    },
+    {
+        "id": "a1-414",
+        "lemma": "stehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃteː.ən/",
+        "definition_target": "to stand (to be upright, support oneself in an erect position)"
+    },
+    {
+        "id": "a1-415",
+        "lemma": "die Eltern (pl.)",
+        "cefr_level": "A1",
+        "pos": "noun",
+        "ipa": "/əltəʁn pl./",
+        "definition_target": "parents"
+    },
+    {
+        "id": "a1-416",
+        "lemma": "von",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/fɔn/",
+        "definition_target": "from"
+    },
+    {
+        "id": "a1-417",
+        "lemma": "drücken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈdʁʏkən/",
+        "definition_target": "to press, to push"
+    },
+    {
+        "id": "a1-418",
+        "lemma": "gefallen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ɡəˈfaln̩/",
+        "definition_target": "to please; to appeal to .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’]"
+    },
+    {
+        "id": "a1-419",
+        "lemma": "das Dorf",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/dɔrf/",
+        "definition_target": "village (rural habitation of size between a hamlet and a town)"
+    },
+    {
+        "id": "a1-420",
+        "lemma": "der Fuß",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fuːs/",
+        "definition_target": "foot (body part)"
+    },
+    {
+        "id": "a1-421",
+        "lemma": "sprechen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃprɛçən/",
+        "definition_target": "to speak (some language, the truth, etc.)"
+    },
+    {
+        "id": "a1-422",
+        "lemma": "an",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/an/",
+        "definition_target": "on, upon, at, in, against"
+    },
+    {
+        "id": "a1-423",
+        "lemma": "die Farbe",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfarbə/",
+        "definition_target": "colour"
+    },
+    {
+        "id": "a1-424",
+        "lemma": "nächst-",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/nɛːçst/",
+        "definition_target": "besides, in addition to"
+    },
+    {
+        "id": "a1-425",
+        "lemma": "schnell",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ʃnɛl/",
+        "definition_target": "quick, fast"
+    },
+    {
+        "id": "a1-426",
+        "lemma": "bestellen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/bəˈʃtɛlən/",
+        "definition_target": "to order (e.g. food at a restaurant, items for delivery)"
+    },
+    {
+        "id": "a1-427",
+        "lemma": "die Durchsage",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈdʊʁçˌzaːɡə]",
+        "definition_target": "An announcement over loudspeakers or on the radio."
+    },
+    {
+        "id": "a1-428",
+        "lemma": "ausländisch",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/aʊslɛndɪʃ/",
+        "definition_target": "foreign"
+    },
+    {
+        "id": "a1-429",
+        "lemma": "rauchen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʁaʊ̯xən/",
+        "definition_target": "to smoke, give off smoke"
+    },
+    {
+        "id": "a1-430",
+        "lemma": "anmachen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈanˌmaχən/",
+        "definition_target": "to switch on, to turn on (a lamp, a stove, an electronic device, etc.)"
+    },
+    {
+        "id": "a1-431",
+        "lemma": "die Klasse",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈklasə/",
+        "definition_target": "a class; a grouping\n form; grade; year\n class (grouping based on upbringing, job, wealth, etc.)\n\n class"
+    },
+    {
+        "id": "a1-432",
+        "lemma": "gehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈɡeːən/",
+        "definition_target": "to go, to walk"
+    },
+    {
+        "id": "a1-433",
+        "lemma": "der Partner",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈpaʁtnɐ]",
+        "definition_target": "partner, associate"
+    },
+    {
+        "id": "a1-434",
+        "lemma": "oder",
+        "cefr_level": "A1",
+        "pos": "Conjunction",
+        "ipa": "/ˈoːdər/",
+        "definition_target": "or"
+    },
+    {
+        "id": "a1-435",
+        "lemma": "die Nummer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈnʊmɐ/",
+        "definition_target": "number; see usage notes below"
+    },
+    {
+        "id": "a1-436",
+        "lemma": "die Jacke",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈjakə/",
+        "definition_target": "jacket"
+    },
+    {
+        "id": "a1-437",
+        "lemma": "um",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/ʊm/",
+        "definition_target": "about"
+    },
+    {
+        "id": "a1-438",
+        "lemma": "ander-",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈʔandər/",
+        "definition_target": "See anderer."
+    },
+    {
+        "id": "a1-439",
+        "lemma": "die Leute (pl.)",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈlɔɪ̯tə/",
+        "definition_target": "people; persons"
+    },
+    {
+        "id": "a1-440",
+        "lemma": "ledig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈleːdɪç/",
+        "definition_target": "unmarried"
+    },
+    {
+        "id": "a1-441",
+        "lemma": "dir",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/diːɐ̯/",
+        "definition_target": "dative of du; you, to you."
+    },
+    {
+        "id": "a1-442",
+        "lemma": "wandern",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈvandɐn/",
+        "definition_target": "to hike, to go trekking"
+    },
+    {
+        "id": "a1-443",
+        "lemma": "unser-",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/ˈʔʊnzɐ/",
+        "definition_target": "genitive of wir"
+    },
+    {
+        "id": "a1-444",
+        "lemma": "die Rechnung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʁɛçnʊŋ(k)/",
+        "definition_target": "bill, restaurant bill"
+    },
+    {
+        "id": "a1-445",
+        "lemma": "woher",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/voˈheːɐ̯/",
+        "definition_target": "where from, whence"
+    },
+    {
+        "id": "a1-446",
+        "lemma": "fahren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈfaːʁən]",
+        "definition_target": "to go at speed"
+    },
+    {
+        "id": "a1-447",
+        "lemma": "der Bruder",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbruːdɐ/",
+        "definition_target": "brother"
+    },
+    {
+        "id": "a1-448",
+        "lemma": "zusammen",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/tsuˈzamən/",
+        "definition_target": "together, jointly"
+    },
+    {
+        "id": "a1-449",
+        "lemma": "das Apartment",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/apaʁtmənt/",
+        "definition_target": "apartment"
+    },
+    {
+        "id": "a1-450",
+        "lemma": "letzt-",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/lətst-/",
+        "definition_target": "inflection of letzen:\nsecond/third-person singular present\nsecond-person plural present\nplural imperative"
+    },
+    {
+        "id": "a1-451",
+        "lemma": "schlecht",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ʃlɛçt/",
+        "definition_target": "bad, evil, wicked (the opposite of good; immoral)"
+    },
+    {
+        "id": "a1-452",
+        "lemma": "das Studium",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃtuːdi̯ʊm/",
+        "definition_target": "study"
+    },
+    {
+        "id": "a1-453",
+        "lemma": "der Ausgang",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔaʊ̯sˌɡaŋ/",
+        "definition_target": "exit (passage from inside to outside)"
+    },
+    {
+        "id": "a1-454",
+        "lemma": "pünktlich",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈpʏŋktlɪç/",
+        "definition_target": "punctual, on time"
+    },
+    {
+        "id": "a1-455",
+        "lemma": "die Zeitung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈt͡saɪ̯tʊŋ/",
+        "definition_target": "newspaper"
+    },
+    {
+        "id": "a1-456",
+        "lemma": "einladen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈaɪ̯nˌlaːdən/",
+        "definition_target": "to invite"
+    },
+    {
+        "id": "a1-457",
+        "lemma": "stellen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃtɛlən/",
+        "definition_target": "causative of stehen: to put, place, position (someone or something) such that it stands upright"
+    },
+    {
+        "id": "a1-458",
+        "lemma": "die Auskunft",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaʊ̯sˌkʊnft/",
+        "definition_target": "enquiry"
+    },
+    {
+        "id": "a1-459",
+        "lemma": "verkaufen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/fɛɐ̯ˈkaʊ̯fən/",
+        "definition_target": "to sell (something in exchange for money)"
+    },
+    {
+        "id": "a1-460",
+        "lemma": "weh tun",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/vəh tʊn/",
+        "definition_target": "alternative form of wehtun"
+    },
+    {
+        "id": "a1-461",
+        "lemma": "zu",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/t͡suː/",
+        "definition_target": "to, towards (indicates directionality)"
+    },
+    {
+        "id": "a1-462",
+        "lemma": "das Bild",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/bɪlt/",
+        "definition_target": "depiction, image, picture"
+    },
+    {
+        "id": "a1-463",
+        "lemma": "die Dusche",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈduːʃə/",
+        "definition_target": "a shower (for bathing)"
+    },
+    {
+        "id": "a1-464",
+        "lemma": "die Firma",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fɪrma/",
+        "definition_target": "A company, a business."
+    },
+    {
+        "id": "a1-465",
+        "lemma": "abfliegen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔapˌfliːɡŋ̩/",
+        "definition_target": "to take off (from the ground), to fly away"
+    },
+    {
+        "id": "a1-466",
+        "lemma": "gestern",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈɡɛstərn/",
+        "definition_target": "yesterday"
+    },
+    {
+        "id": "a1-467",
+        "lemma": "hell",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/hɛl/",
+        "definition_target": "clear, bright, light"
+    },
+    {
+        "id": "a1-468",
+        "lemma": "holen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈhoːlən/",
+        "definition_target": "to (go) get, to fetch (to go somewhere and take something to bring back)"
+    },
+    {
+        "id": "a1-469",
+        "lemma": "der Ausflug",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔaʊ̯sfluːk/",
+        "definition_target": "excursion, outing, short trip"
+    },
+    {
+        "id": "a1-470",
+        "lemma": "die Disco",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈdɪsko/",
+        "definition_target": "discotheque, nightclub"
+    },
+    {
+        "id": "a1-471",
+        "lemma": "die Entschuldigung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɛntˈʃʊldiɡʊŋ/",
+        "definition_target": "apology (expression of remorse or regret)"
+    },
+    {
+        "id": "a1-472",
+        "lemma": "der Bahnhof",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbaːnˌhoːf/",
+        "definition_target": "railway depot, railroad station, railway station, train station"
+    },
+    {
+        "id": "a1-473",
+        "lemma": "der Gast",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ɡast]",
+        "definition_target": "guest"
+    },
+    {
+        "id": "a1-474",
+        "lemma": "der Urlaub",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈuːɐ̯ˌlaʊ̯p/",
+        "definition_target": "holiday, vacation"
+    },
+    {
+        "id": "a1-475",
+        "lemma": "überweisen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˌyːbəʁˈvaɪ̯zən/",
+        "definition_target": "to transfer, to wire .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘money’ and auf (+ accusative) ‘to someone/something’]"
+    },
+    {
+        "id": "a1-476",
+        "lemma": "die Sonne",
+        "cefr_level": "A1",
+        "pos": "Proper noun",
+        "ipa": "/ˈzɔnə/",
+        "definition_target": "the Sun"
+    },
+    {
+        "id": "a1-477",
+        "lemma": "dürfen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈdʏrfən/",
+        "definition_target": "to be allowed (to do something); to be permitted (to do something); may"
+    },
+    {
+        "id": "a1-478",
+        "lemma": "das Gepäck",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈpɛk/",
+        "definition_target": "luggage, baggage"
+    },
+    {
+        "id": "a1-479",
+        "lemma": "werden",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈveːʁdən/",
+        "definition_target": "will, to be going to, forms the future tense .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with bare infinitive ‘do something’]"
+    },
+    {
+        "id": "a1-480",
+        "lemma": "scheinen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃaɪnən/",
+        "definition_target": "to shine; to gleam"
+    },
+    {
+        "id": "a1-481",
+        "lemma": "das Angebot",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈanɡəˌboːt/",
+        "definition_target": "offer, proposition"
+    },
+    {
+        "id": "a1-482",
+        "lemma": "best-",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/bɛst/",
+        "definition_target": "best; superlative form of gut"
+    },
+    {
+        "id": "a1-483",
+        "lemma": "all-",
+        "cefr_level": "A1",
+        "pos": "Determiner",
+        "ipa": "/al/",
+        "definition_target": "all"
+    },
+    {
+        "id": "a1-484",
+        "lemma": "jed-",
+        "cefr_level": "A1",
+        "pos": "Determiner",
+        "ipa": "/jeːt/",
+        "definition_target": "every; each"
+    },
+    {
+        "id": "a1-485",
+        "lemma": "alt",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/alt/",
+        "definition_target": "old"
+    },
+    {
+        "id": "a1-486",
+        "lemma": "die Schule",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃuːlə/",
+        "definition_target": "school (an institution dedicated to teaching and learning (especially before university); department/institute at a college or university; art movement; followers of a particular doctrine)"
+    },
+    {
+        "id": "a1-487",
+        "lemma": "abfahren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈapfaːrən]",
+        "definition_target": "to depart, to leave [auxiliary sein]"
+    },
+    {
+        "id": "a1-488",
+        "lemma": "wissen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈvɪsn̩/",
+        "definition_target": "to know; to be aware of (a fact)"
+    },
+    {
+        "id": "a1-489",
+        "lemma": "weg sein",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/veːk zaɪ̯n/",
+        "definition_target": "to be gone; to be away"
+    },
+    {
+        "id": "a1-490",
+        "lemma": "in",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/ʔɪn/",
+        "definition_target": ".mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative] in, inside, within, at (inside a building)"
+    },
+    {
+        "id": "a1-491",
+        "lemma": "die Einladung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈaɪ̯nˌlaːdʊŋ]",
+        "definition_target": "invitation"
+    },
+    {
+        "id": "a1-492",
+        "lemma": "klein",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/klaɪ̯n/",
+        "definition_target": "small, little, wee"
+    },
+    {
+        "id": "a1-493",
+        "lemma": "lachen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈlaxən/",
+        "definition_target": "to laugh"
+    },
+    {
+        "id": "a1-494",
+        "lemma": "besetzt",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "[bəˈzɛtst]",
+        "definition_target": "past participle of besetzen"
+    },
+    {
+        "id": "a1-495",
+        "lemma": "die Kasse",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkasə/",
+        "definition_target": "cash register, cash box"
+    },
+    {
+        "id": "a1-496",
+        "lemma": "frei",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/fʁaɪ̯/",
+        "definition_target": "free; unenslaved; unimprisoned"
+    },
+    {
+        "id": "a1-497",
+        "lemma": "wohin",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/voˈhɪn/",
+        "definition_target": "where to, whither"
+    },
+    {
+        "id": "a1-498",
+        "lemma": "rechts",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ʁɛçt͡s/",
+        "definition_target": "on the right"
+    },
+    {
+        "id": "a1-499",
+        "lemma": "der Schinken",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃɪŋkən/",
+        "definition_target": "ham, pork from the hindquarter"
+    },
+    {
+        "id": "a1-500",
+        "lemma": "das Bett",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/bɛt/",
+        "definition_target": "bed (piece of furniture, usually flat and soft, for resting or sleeping on; one's place of sleep or rest)"
+    },
+    {
+        "id": "a1-501",
+        "lemma": "(sich) anziehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈantsiːən/",
+        "definition_target": "senses related to dressing\n to get dressed [auxiliary haben]"
+    },
+    {
+        "id": "a1-502",
+        "lemma": "die Großmutter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɡʁoːsˌmʊtɐ/",
+        "definition_target": "grandmother"
+    },
+    {
+        "id": "a1-503",
+        "lemma": "die Familie",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/faˈmiːli̯ə/",
+        "definition_target": "family"
+    },
+    {
+        "id": "a1-504",
+        "lemma": "unterschreiben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˌʊn.tɐˈʃʁaɪ̯.bn̩]",
+        "definition_target": "to sign (write one’s signature)"
+    },
+    {
+        "id": "a1-505",
+        "lemma": "gestorben",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "/ɡəˈʃtɔʁbən/",
+        "definition_target": "past participle of sterben"
+    },
+    {
+        "id": "a1-506",
+        "lemma": "die Pause",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈpaʊ̯zə/",
+        "definition_target": "pause, break"
+    },
+    {
+        "id": "a1-507",
+        "lemma": "besichtigen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/bəˈzɪçtɪɡən/",
+        "definition_target": "to visit (a city, tourist site, monument etc.)"
+    },
+    {
+        "id": "a1-508",
+        "lemma": "das Telefon",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˌteːləˈfoːn/",
+        "definition_target": "telephone"
+    },
+    {
+        "id": "a1-509",
+        "lemma": "der Tisch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/tɪʃ/",
+        "definition_target": "table (a piece of furniture with a relatively deep surface at roughly waist or knee level); specific uses include:\ndining table, dinner table"
+    },
+    {
+        "id": "a1-510",
+        "lemma": "die Papiere (pl.)",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/paˈpiːʁə/",
+        "definition_target": "papers; documents"
+    },
+    {
+        "id": "a1-511",
+        "lemma": "schließen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈʃliːsn̩]",
+        "definition_target": "to shut; to close; to shut down"
+    },
+    {
+        "id": "a1-512",
+        "lemma": "der Text",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/tɛkst/",
+        "definition_target": "text (writing consisting of several sentences and forming a discrete unit)"
+    },
+    {
+        "id": "a1-513",
+        "lemma": "ankommen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔanˌkɔmən/",
+        "definition_target": "to arrive"
+    },
+    {
+        "id": "a1-514",
+        "lemma": "schmecken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈʃmɛkn̩]",
+        "definition_target": "to taste .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with adjective ‘good, bad, sweet, salty, etc.’ or nach (+ dative) ‘like something’]"
+    },
+    {
+        "id": "a1-515",
+        "lemma": "kaputt",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/kaˈpʊt/",
+        "definition_target": "destroyed, broken, out of order"
+    },
+    {
+        "id": "a1-516",
+        "lemma": "bei",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/baɪ̯/",
+        "definition_target": "by, near"
+    },
+    {
+        "id": "a1-517",
+        "lemma": "euer",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/ˈɔʏ̯ɐ/",
+        "definition_target": "genitive singular of ihr."
+    },
+    {
+        "id": "a1-518",
+        "lemma": "der Schlüssel",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃlʏsl̩/",
+        "definition_target": "a key"
+    },
+    {
+        "id": "a1-519",
+        "lemma": "böse",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈbøːzə/",
+        "definition_target": "evil; malicious; wicked"
+    },
+    {
+        "id": "a1-520",
+        "lemma": "noch",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/nɔx/",
+        "definition_target": "still, yet (up to and including a given time)"
+    },
+    {
+        "id": "a1-521",
+        "lemma": "der Hunger",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhʊŋɐ/",
+        "definition_target": "hunger"
+    },
+    {
+        "id": "a1-522",
+        "lemma": "dich",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/dɪç/",
+        "definition_target": "accusative of du; you, thee ."
+    },
+    {
+        "id": "a1-523",
+        "lemma": "Sie",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/ziː/",
+        "definition_target": "you"
+    },
+    {
+        "id": "a1-524",
+        "lemma": "die Ankunft",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈankʊnft/",
+        "definition_target": "arrival"
+    },
+    {
+        "id": "a1-525",
+        "lemma": "der Student",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʃtuˈdɛnt/",
+        "definition_target": "student (person attending lectures at a university; male or of unspecified sex)"
+    },
+    {
+        "id": "a1-526",
+        "lemma": "die Butter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbʊtɐ/",
+        "definition_target": "butter"
+    },
+    {
+        "id": "a1-527",
+        "lemma": "benutzen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[bəˈnʊtsn̩]",
+        "definition_target": "to make use (of)"
+    },
+    {
+        "id": "a1-528",
+        "lemma": "die Freizeit",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fʁaɪtsaɪt/",
+        "definition_target": "free time, leisure time, spare time. The time during which one is not working."
+    },
+    {
+        "id": "a1-529",
+        "lemma": "die Post",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/pɔst/",
+        "definition_target": "mail, post (sent and received letters etc.)"
+    },
+    {
+        "id": "a1-530",
+        "lemma": "der Opa",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈoːpʰa/",
+        "definition_target": "grandpa"
+    },
+    {
+        "id": "a1-531",
+        "lemma": "das Praktikum",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈpʁaktikʊm/",
+        "definition_target": "internship (job taken by a student), apprenticeship"
+    },
+    {
+        "id": "a1-532",
+        "lemma": "das Auge",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaʊ̯ɡə/",
+        "definition_target": "eye"
+    },
+    {
+        "id": "a1-533",
+        "lemma": "der Brief",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbʁiːf/",
+        "definition_target": "letter (written message)"
+    },
+    {
+        "id": "a1-534",
+        "lemma": "das Zimmer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈt͡sɪmɐ/",
+        "definition_target": "room (separate part of a building, enclosed by walls, a floor and a ceiling)"
+    },
+    {
+        "id": "a1-535",
+        "lemma": "die Straßenbahn",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃtraːsənˌbaːn/",
+        "definition_target": "streetcar, tramway"
+    },
+    {
+        "id": "a1-536",
+        "lemma": "hallo",
+        "cefr_level": "A1",
+        "pos": "Interjection",
+        "ipa": "/ˈhalo/",
+        "definition_target": "hello\na general greeting used when meeting someone\nan initial response when picking up a phone call\na call for response to try and catch someone's attention"
+    },
+    {
+        "id": "a1-537",
+        "lemma": "verboten",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "/fɛɐ̯ˈboːtn̩/",
+        "definition_target": "past participle of verbieten"
+    },
+    {
+        "id": "a1-538",
+        "lemma": "spielen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃpiːlən/",
+        "definition_target": "to play (engage in some activity for fun or entertainment) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with mit (+ dative) ‘with someone/something’]"
+    },
+    {
+        "id": "a1-539",
+        "lemma": "suchen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈzuːxən/",
+        "definition_target": "to search, to look for .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative or nach (+ dative) ‘something/someone’]"
+    },
+    {
+        "id": "a1-540",
+        "lemma": "das Gleis",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡlaɪ̯s/",
+        "definition_target": "railway (track on which trains run)"
+    },
+    {
+        "id": "a1-541",
+        "lemma": "der Reis",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʁaɪ̯s/",
+        "definition_target": "rice"
+    },
+    {
+        "id": "a1-542",
+        "lemma": "das Schild",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʃɪlt/",
+        "definition_target": "sign; notice; shield"
+    },
+    {
+        "id": "a1-543",
+        "lemma": "fragen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈfʁaːɡən/",
+        "definition_target": "to ask .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with accusative ‘someone’ and accusative ‘something’]"
+    },
+    {
+        "id": "a1-544",
+        "lemma": "der Wind",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/vɪnt/",
+        "definition_target": "wind; the movement of air usually caused by convection or differences of air pressure"
+    },
+    {
+        "id": "a1-545",
+        "lemma": "der Saft",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/zaft/",
+        "definition_target": "juice"
+    },
+    {
+        "id": "a1-546",
+        "lemma": "einkaufen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈaɪ̯nˌkaʊ̯fən/",
+        "definition_target": "to shop"
+    },
+    {
+        "id": "a1-547",
+        "lemma": "der Vater",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈfaːtər/",
+        "definition_target": "father"
+    },
+    {
+        "id": "a1-548",
+        "lemma": "die Mitte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈmɪ.tə/",
+        "definition_target": "middle"
+    },
+    {
+        "id": "a1-549",
+        "lemma": "die Polizei",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˌpo.liˈt͡saɪ̯]",
+        "definition_target": "police; law enforcement"
+    },
+    {
+        "id": "a1-550",
+        "lemma": "weiter",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "[ˈvaɪ̯tɐ]",
+        "definition_target": "comparative degree of weit"
+    },
+    {
+        "id": "a1-551",
+        "lemma": "der Arbeitsplatz",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʔaʁbaɪ̯tsˌplats/",
+        "definition_target": "workplace"
+    },
+    {
+        "id": "a1-552",
+        "lemma": "breit",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/bʁaɪ̯t/",
+        "definition_target": "broad, wide"
+    },
+    {
+        "id": "a1-553",
+        "lemma": "der Mann",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/man/",
+        "definition_target": "man, male human being"
+    },
+    {
+        "id": "a1-554",
+        "lemma": "billig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "[ˈbɪlɪç]",
+        "definition_target": "appropriate, meet, fair"
+    },
+    {
+        "id": "a1-555",
+        "lemma": "lange",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "[ˈlaŋə]",
+        "definition_target": "long, for a long time"
+    },
+    {
+        "id": "a1-556",
+        "lemma": "die Gruppe",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɡʁʊpə/",
+        "definition_target": "group .mw-parser-output .defdate{font-size:smaller}"
+    },
+    {
+        "id": "a1-557",
+        "lemma": "links",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/lɪŋks/",
+        "definition_target": "on the left"
+    },
+    {
+        "id": "a1-558",
+        "lemma": "die Ordnung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɔrdnʊŋ/",
+        "definition_target": "arrangement, regulation"
+    },
+    {
+        "id": "a1-559",
+        "lemma": "das Café",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/kaˈfeː/",
+        "definition_target": "a café, a coffee shop"
+    },
+    {
+        "id": "a1-560",
+        "lemma": "auf sein",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/aʊ̯f zaɪ̯n/",
+        "definition_target": "to be open; to be switched on"
+    },
+    {
+        "id": "a1-561",
+        "lemma": "laut",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/laʊ̯t/",
+        "definition_target": "loud, noisy"
+    },
+    {
+        "id": "a1-562",
+        "lemma": "die Anmeldung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/anməldʊŋ/",
+        "definition_target": "application"
+    },
+    {
+        "id": "a1-563",
+        "lemma": "lang",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/laŋ(k)/",
+        "definition_target": "long; lengthy (in space or time)"
+    },
+    {
+        "id": "a1-564",
+        "lemma": "der Fisch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/fɪʃ/",
+        "definition_target": "fish (cold-blooded vertebrates living in water)"
+    },
+    {
+        "id": "a1-565",
+        "lemma": "der Koffer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkɔfɐ/",
+        "definition_target": "a case; a suitcase or briefcase"
+    },
+    {
+        "id": "a1-566",
+        "lemma": "die Großeltern (pl.)",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈɡʁoːsˌʔɛltɐn/",
+        "definition_target": "grandparents"
+    },
+    {
+        "id": "a1-567",
+        "lemma": "die Möbel (pl.)",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈmøːbl̩/",
+        "definition_target": "furniture"
+    },
+    {
+        "id": "a1-568",
+        "lemma": "arbeiten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈaʁbaɪ̯tən/",
+        "definition_target": "to work (to do a specific task by employing physical or mental powers) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with an (+ dative)]"
+    },
+    {
+        "id": "a1-569",
+        "lemma": "der Herd",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/heːrt/",
+        "definition_target": "cooker; stove"
+    },
+    {
+        "id": "a1-570",
+        "lemma": "warum",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/vaˈʁʊm/",
+        "definition_target": "why; for what reason"
+    },
+    {
+        "id": "a1-571",
+        "lemma": "so",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/zoː/",
+        "definition_target": "so, such, that"
+    },
+    {
+        "id": "a1-572",
+        "lemma": "das Schwimmbad",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃvɪmˌbaːt/",
+        "definition_target": "public pool, public swimming pool, baths, swimming bath"
+    },
+    {
+        "id": "a1-573",
+        "lemma": "der See",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/zeː/",
+        "definition_target": "lake"
+    },
+    {
+        "id": "a1-574",
+        "lemma": "der",
+        "cefr_level": "A1",
+        "pos": "Article",
+        "ipa": "/deːr/",
+        "definition_target": "the"
+    },
+    {
+        "id": "a1-575",
+        "lemma": "geben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ɡeːb(ə)n]",
+        "definition_target": "to give (changing ownership) .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘someone’ and accusative ‘something’]"
+    },
+    {
+        "id": "a1-576",
+        "lemma": "morgen",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈmɔrɡən/",
+        "definition_target": "tomorrow"
+    },
+    {
+        "id": "a1-577",
+        "lemma": "das Einzelzimmer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/aɪntsəltsɪmməʁ/",
+        "definition_target": "single room"
+    },
+    {
+        "id": "a1-578",
+        "lemma": "die Lösung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈløːzʊŋ/",
+        "definition_target": "solution (answer to a riddle or problem)"
+    },
+    {
+        "id": "a1-579",
+        "lemma": "der Schuh",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ʃuː/",
+        "definition_target": "shoe"
+    },
+    {
+        "id": "a1-580",
+        "lemma": "vielleicht",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/fiˈlaɪ̯çt/",
+        "definition_target": "perhaps, maybe"
+    },
+    {
+        "id": "a1-581",
+        "lemma": "die Arbeit",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaʁbaɪ̯t/",
+        "definition_target": "toil, regularly performed work, regularly pursued economic activity, labor, job, employment, occupation"
+    },
+    {
+        "id": "a1-582",
+        "lemma": "für",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/fyːɐ̯/",
+        "definition_target": "for"
+    },
+    {
+        "id": "a1-583",
+        "lemma": "das Doppelzimmer",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/doppəltsɪmməʁ/",
+        "definition_target": "double room"
+    },
+    {
+        "id": "a1-584",
+        "lemma": "die Unterschrift",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʊntɐˌʃʁɪft/",
+        "definition_target": "signature"
+    },
+    {
+        "id": "a1-585",
+        "lemma": "das Land",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/lant/",
+        "definition_target": "country (territory of a nation)"
+    },
+    {
+        "id": "a1-586",
+        "lemma": "später",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈʃpɛːtɐ/",
+        "definition_target": "comparative degree of spät; later"
+    },
+    {
+        "id": "a1-587",
+        "lemma": "das Geschenk",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ɡəˈʃɛŋk/",
+        "definition_target": "present, gift"
+    },
+    {
+        "id": "a1-588",
+        "lemma": "übernachten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/yːbəʁˈnaxtən/",
+        "definition_target": "to stay overnight, to overnight, stay the night, sleep over"
+    },
+    {
+        "id": "a1-589",
+        "lemma": "der Kindergarten",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkɪndərˌɡartən/",
+        "definition_target": "nursery school; kindergarten; day care center (institution where children below school age play and are looked after during the day)"
+    },
+    {
+        "id": "a1-590",
+        "lemma": "die Mutter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈmʊtər/",
+        "definition_target": "mother"
+    },
+    {
+        "id": "a1-591",
+        "lemma": "machen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈmaxən/",
+        "definition_target": "to make, to produce, to create (an object, arrangement, situation, etc.)"
+    },
+    {
+        "id": "a1-592",
+        "lemma": "wie",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/viː/",
+        "definition_target": "how"
+    },
+    {
+        "id": "a1-593",
+        "lemma": "der Beamte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/bəˈʔamtə/",
+        "definition_target": "female equivalent of Beamter: government employee, (government) official, civil servant, public servant, (police) officer"
+    },
+    {
+        "id": "a1-594",
+        "lemma": "der Bus",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/bʊs/",
+        "definition_target": "bus (public transport)"
+    },
+    {
+        "id": "a1-595",
+        "lemma": "das Alter",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaltər/",
+        "definition_target": "age, old age"
+    },
+    {
+        "id": "a1-596",
+        "lemma": "auf",
+        "cefr_level": "A1",
+        "pos": "Preposition",
+        "ipa": "/aʊ̯f/",
+        "definition_target": ".mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative] on, upon (positioned at the top of)"
+    },
+    {
+        "id": "a1-597",
+        "lemma": "die Bäckerei",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/bɛkəˈʁai/",
+        "definition_target": "bakery, baker’s, bakehouse, bakeshop"
+    },
+    {
+        "id": "a1-598",
+        "lemma": "zurück",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/t͡suˈʁʏk/",
+        "definition_target": "back, backward, backwards, to the rear."
+    },
+    {
+        "id": "a1-599",
+        "lemma": "der Chef",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ʃɛf]",
+        "definition_target": "boss, chief"
+    },
+    {
+        "id": "a1-600",
+        "lemma": "möglich",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈmøːklɪç/",
+        "definition_target": "possible (what can be done or achieved)"
+    },
+    {
+        "id": "a1-601",
+        "lemma": "die Stelle",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃtɛlə/",
+        "definition_target": "place, stead, location, position, lieu"
+    },
+    {
+        "id": "a1-602",
+        "lemma": "die Miete",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈmiːtə/",
+        "definition_target": "rent"
+    },
+    {
+        "id": "a1-603",
+        "lemma": "schwimmen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʃvɪmən/",
+        "definition_target": "to swim (to use swimming motions to move in the water) [auxiliary sein]"
+    },
+    {
+        "id": "a1-604",
+        "lemma": "verheiratet",
+        "cefr_level": "A1",
+        "pos": "Participle",
+        "ipa": "/fɛɐ̯ˈhaɪ̯ʁaːtət/",
+        "definition_target": "past participle of verheiraten"
+    },
+    {
+        "id": "a1-605",
+        "lemma": "abgeben",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈap.ɡeːbn̩]",
+        "definition_target": "to give up, relinquish, let go, concede, hand over, etc. (power, money, valuable objects, etc.)"
+    },
+    {
+        "id": "a1-606",
+        "lemma": "enden",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈɛndən/",
+        "definition_target": "to end"
+    },
+    {
+        "id": "a1-607",
+        "lemma": "die Prüfung",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈpʁyːfʊŋ/",
+        "definition_target": "an official test or examination on a subject"
+    },
+    {
+        "id": "a1-608",
+        "lemma": "selbstständig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈzɛlpstˌʃtɛndɪç/",
+        "definition_target": "independent"
+    },
+    {
+        "id": "a1-609",
+        "lemma": "tot",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/toːt/",
+        "definition_target": "dead, deceased"
+    },
+    {
+        "id": "a1-610",
+        "lemma": "hier",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/hiːr/",
+        "definition_target": "here; in this place; refers to an environment one is currently in, or to something within reach"
+    },
+    {
+        "id": "a1-611",
+        "lemma": "die Hausaufgabe",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhaʊ̯sʔaʊ̯fˌɡaːbə/",
+        "definition_target": "homework assignment, a piece of exercise or examination by which a teacher or examiner tries the performance&nbsp;of a student"
+    },
+    {
+        "id": "a1-612",
+        "lemma": "der Baum",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/baʊ̯m/",
+        "definition_target": "tree"
+    },
+    {
+        "id": "a1-613",
+        "lemma": "das Ausland",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈaʊ̯slant/",
+        "definition_target": "foreign countries"
+    },
+    {
+        "id": "a1-614",
+        "lemma": "leise",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈlaɪ.zə/",
+        "definition_target": "quiet, soft, low"
+    },
+    {
+        "id": "a1-615",
+        "lemma": "(sich) anmelden",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʔanmɛldn̩/",
+        "definition_target": "to announce, declare"
+    },
+    {
+        "id": "a1-616",
+        "lemma": "die Flasche",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈflaʃə/",
+        "definition_target": "bottle; flask; flagon"
+    },
+    {
+        "id": "a1-617",
+        "lemma": "das Papier",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/paˈpiːɐ̯/",
+        "definition_target": "paper (material)"
+    },
+    {
+        "id": "a1-618",
+        "lemma": "das Datum",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈdaːtʊm/",
+        "definition_target": "date (specific day for an event to take place)"
+    },
+    {
+        "id": "a1-619",
+        "lemma": "grillen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/gʁɪllən/",
+        "definition_target": "to grill"
+    },
+    {
+        "id": "a1-620",
+        "lemma": "die Information",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˌɪnfɔʁmaˈtsjoːn/",
+        "definition_target": "a piece of information;  information, intelligence (things to be known about a topic)"
+    },
+    {
+        "id": "a1-621",
+        "lemma": "die Heimat",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhaɪ̯ma(ː)t/",
+        "definition_target": "home, home town, homeland, native land"
+    },
+    {
+        "id": "a1-622",
+        "lemma": "dauern",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈdaʊ̯ɐn/",
+        "definition_target": "to last, to continue, to persist (for a period of time)"
+    },
+    {
+        "id": "a1-623",
+        "lemma": "die Fahrkarte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ˈfaːɐ̯ˌkaʁtə]",
+        "definition_target": "fare ticket"
+    },
+    {
+        "id": "a1-624",
+        "lemma": "jetzt",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/jɛtst/",
+        "definition_target": "now (at this moment, right now)"
+    },
+    {
+        "id": "a1-625",
+        "lemma": "die Hilfe",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhɪlfə/",
+        "definition_target": "help, aid\n the act of helping, assistance"
+    },
+    {
+        "id": "a1-626",
+        "lemma": "sein",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/zaɪ̯n/",
+        "definition_target": "forms the present perfect and past perfect tenses of certain verbs"
+    },
+    {
+        "id": "a1-627",
+        "lemma": "die CD",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/tseˈdeː/",
+        "definition_target": "CD (compact disc)"
+    },
+    {
+        "id": "a1-628",
+        "lemma": "der Freund",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/frɔʏ̯nt/",
+        "definition_target": "friend"
+    },
+    {
+        "id": "a1-629",
+        "lemma": "das Restaurant",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/rɛs.toˈrãː/",
+        "definition_target": "restaurant"
+    },
+    {
+        "id": "a1-630",
+        "lemma": "der Bauch",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/baʊ̯x/",
+        "definition_target": "abdomen, belly"
+    },
+    {
+        "id": "a1-631",
+        "lemma": "die E-Mail",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈiːˌmɛɪ̯l/",
+        "definition_target": "e-mail (system; letter)"
+    },
+    {
+        "id": "a1-632",
+        "lemma": "klar",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "[kläː(ɐ̯)]",
+        "definition_target": "clear; transparent; bright"
+    },
+    {
+        "id": "a1-633",
+        "lemma": "die Anrede",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈanˌʁeːdə/",
+        "definition_target": "salutation, form of address (e.g., in a letter)"
+    },
+    {
+        "id": "a1-634",
+        "lemma": "wir",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/viːɐ̯/",
+        "definition_target": "we"
+    },
+    {
+        "id": "a1-635",
+        "lemma": "ich",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/ɪç/",
+        "definition_target": "I"
+    },
+    {
+        "id": "a1-636",
+        "lemma": "sich",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/zɪç/",
+        "definition_target": "Reflexive pronoun of the third person singular or plural: herself, himself, itself, oneself, themselves"
+    },
+    {
+        "id": "a1-637",
+        "lemma": "der Salat",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/zaˈlaːt/",
+        "definition_target": "salad (mixed, usually cold dish)"
+    },
+    {
+        "id": "a1-638",
+        "lemma": "(sich) waschen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈvaʃən/",
+        "definition_target": "to wash"
+    },
+    {
+        "id": "a1-639",
+        "lemma": "der Balkon",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/balˈkɔŋ/",
+        "definition_target": "balcony (an accessible structure extending from a building, especially outside a window or overlooking a stage)"
+    },
+    {
+        "id": "a1-640",
+        "lemma": "das Haar",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/haːr/",
+        "definition_target": "hair (a singular hair, not limited to the head)"
+    },
+    {
+        "id": "a1-641",
+        "lemma": "das Baby",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbeːbi/",
+        "definition_target": "baby (infant)"
+    },
+    {
+        "id": "a1-642",
+        "lemma": "frühstücken",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈfʁyːˌʃtʏkən/",
+        "definition_target": "to have breakfast, to breakfast (to eat the morning meal)"
+    },
+    {
+        "id": "a1-643",
+        "lemma": "die Stunde",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈʃtʊndə/",
+        "definition_target": "hour"
+    },
+    {
+        "id": "a1-644",
+        "lemma": "aus",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/aʊ̯s/",
+        "definition_target": "out"
+    },
+    {
+        "id": "a1-645",
+        "lemma": "der Preis",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/pʁaɪ̯s/",
+        "definition_target": "price"
+    },
+    {
+        "id": "a1-646",
+        "lemma": "ausfüllen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈaʊ̯sˌfʏlən/",
+        "definition_target": "to fill in; to fill completely; to take up"
+    },
+    {
+        "id": "a1-647",
+        "lemma": "der Buchstabe",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈbuːxʃtaːbə/",
+        "definition_target": "letter (of the alphabet)"
+    },
+    {
+        "id": "a1-648",
+        "lemma": "kennen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈkɛnən/",
+        "definition_target": "to know; to be acquainted with; to be familiar with"
+    },
+    {
+        "id": "a1-649",
+        "lemma": "gültig",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/ˈɡʏltɪç/",
+        "definition_target": "valid, validated, legal"
+    },
+    {
+        "id": "a1-650",
+        "lemma": "der Kopf",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/kɔpf/",
+        "definition_target": "head"
+    },
+    {
+        "id": "a1-651",
+        "lemma": "reparieren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ʁepaˈʁiːʁən/",
+        "definition_target": "to repair"
+    },
+    {
+        "id": "a1-652",
+        "lemma": "der Schluss",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[ʃlʊs]",
+        "definition_target": "end, ending, conclusion,&nbsp;finish"
+    },
+    {
+        "id": "a1-653",
+        "lemma": "das Haus",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "[haʊ̯s]",
+        "definition_target": "house"
+    },
+    {
+        "id": "a1-654",
+        "lemma": "regnen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʁeː.ɡnən/",
+        "definition_target": "to rain"
+    },
+    {
+        "id": "a1-655",
+        "lemma": "legen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈleːɡən/",
+        "definition_target": "causative of liegen: to lay; to put, place, position (someone or something) such that it afterwards lies"
+    },
+    {
+        "id": "a1-656",
+        "lemma": "nehmen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈneːmən/",
+        "definition_target": "to take (something into one's possession or on one's body)"
+    },
+    {
+        "id": "a1-657",
+        "lemma": "antworten",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈantvɔʁtn̩/",
+        "definition_target": "to answer, to reply .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with auf (+ accusative) ‘to a letter, question, etc.’ or dative ‘to someone’]"
+    },
+    {
+        "id": "a1-658",
+        "lemma": "Rad fahren",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈʁaːtˌfaːʁən/",
+        "definition_target": "to cycle, to ride a bike"
+    },
+    {
+        "id": "a1-659",
+        "lemma": "sehr",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/zeːr/",
+        "definition_target": "very"
+    },
+    {
+        "id": "a1-660",
+        "lemma": "umziehen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈʊmˌt͡siːən]",
+        "definition_target": "to move [auxiliary sein]"
+    },
+    {
+        "id": "a1-661",
+        "lemma": "der Appetit",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˌapəˈtiːt/",
+        "definition_target": "appetite"
+    },
+    {
+        "id": "a1-662",
+        "lemma": "die Hochzeit",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈhɔxˌt͡saɪ̯t/",
+        "definition_target": "wedding, marriage (a ceremony in which people are married and/or a celebration thereof)"
+    },
+    {
+        "id": "a1-663",
+        "lemma": "kennenlernen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "[ˈkɛnənˌlɛɐ̯nən]",
+        "definition_target": "to get to know, become acquainted with (a person, place, thing); to befriend."
+    },
+    {
+        "id": "a1-664",
+        "lemma": "die Geschwister (pl.)",
+        "cefr_level": "A1",
+        "pos": "noun",
+        "ipa": "/gəʃvɪstəʁ pl./",
+        "definition_target": "sibling"
+    },
+    {
+        "id": "a1-665",
+        "lemma": "der Bogen",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈboːɡən/",
+        "definition_target": "bow (weapon)"
+    },
+    {
+        "id": "a1-666",
+        "lemma": "der Absender",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈapˌzɛndɐ/",
+        "definition_target": "sender"
+    },
+    {
+        "id": "a1-667",
+        "lemma": "das Wasser",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈva.sər/",
+        "definition_target": "water (H₂O)"
+    },
+    {
+        "id": "a1-668",
+        "lemma": "er",
+        "cefr_level": "A1",
+        "pos": "Pronoun",
+        "ipa": "/eːr/",
+        "definition_target": "he"
+    },
+    {
+        "id": "a1-669",
+        "lemma": "neu",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/nɔʏ̯/",
+        "definition_target": "new"
+    },
+    {
+        "id": "a1-670",
+        "lemma": "der Beruf",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/bəˈʁuːf/",
+        "definition_target": "occupation, profession, trade, job, career"
+    },
+    {
+        "id": "a1-671",
+        "lemma": "bar",
+        "cefr_level": "A1",
+        "pos": "Adjective",
+        "ipa": "/baʁ/",
+        "definition_target": "bare"
+    },
+    {
+        "id": "a1-672",
+        "lemma": "der Prospekt",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/pʁoˈspɛkt/",
+        "definition_target": "brochure"
+    },
+    {
+        "id": "a1-673",
+        "lemma": "bitte",
+        "cefr_level": "A1",
+        "pos": "Adverb",
+        "ipa": "/ˈbɪtə/",
+        "definition_target": "please, if you please (used to make a polite request or affirm an offer)"
+    },
+    {
+        "id": "a1-674",
+        "lemma": "das Hotel",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/hoˈtɛl/",
+        "definition_target": "hotel"
+    },
+    {
+        "id": "a1-675",
+        "lemma": "die Karte",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/ˈkartə/",
+        "definition_target": "card (flat, normally rectangular piece of stiff paper, plastic etc.)"
+    },
+    {
+        "id": "a1-676",
+        "lemma": "das Ticket",
+        "cefr_level": "A1",
+        "pos": "Noun",
+        "ipa": "/tɪckət/",
+        "definition_target": "ticket"
+    },
+    {
+        "id": "a1-677",
+        "lemma": "fehlen",
+        "cefr_level": "A1",
+        "pos": "Verb",
+        "ipa": "/ˈfeːlən/",
+        "definition_target": "for there to be a lack .mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}[with dative ‘to someone/something’ and an (+ dative) ‘of something’]"
+    }
+]

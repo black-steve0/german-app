@@ -1,0 +1,24 @@
+{
+  "A1": [
+    {
+      "word": "HAUS",
+      "clue": "house"
+    },
+    {
+      "word": "SONNE",
+      "clue": "sun"
+    }
+  ],
+  "A2": [
+    {
+      "word": "URLAUB",
+      "clue": "holiday"
+    }
+  ],
+  "B1": [
+    {
+      "word": "ZUKUNFT",
+      "clue": "future"
+    }
+  ]
+}

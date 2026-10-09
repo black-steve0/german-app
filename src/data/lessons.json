@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "a1-1",
+    "level": "A1",
+    "n": 1,
+    "title": "Greetings & introductions",
+    "titleDe": "Begrüßung",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "hallo",
+        "en": "hello"
+      },
+      {
+        "de": "tschüss",
+        "en": "bye"
+      },
+      {
+        "de": "der Name",
+        "en": "the name"
+      },
+      {
+        "de": "die Frau",
+        "en": "the woman / Mrs"
+      },
+      {
+        "de": "der Mann",
+        "en": "the man"
+      },
+      {
+        "de": "das Land",
+        "en": "the country"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+      },
+      {
+        "de": "Ich komme aus Spanien.",
+        "en": "I come from Spain."
+      },
+      {
+        "de": "Freut mich!",
+        "en": "Nice to meet you!"
+      },
+      {
+        "de": "Woher kommst du?",
+        "en": "Where are you from?"
+      }
+    ],
+    "grammar": {
+      "title": "The verbs sein (to be) and heißen (to be called)",
+      "points": [
+        "sein is irregular: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+        "heißen is regular: ich heiße, du heißt, er heißt.",
+        "Use Sie (capital S) for formal 'you'."
+      ],
+      "examples": [
+        {
+          "de": "Ich bin Lena.",
+          "en": "I am Lena."
+        },
+        {
+          "de": "Wie heißen Sie?",
+          "en": "What is your name? (formal)"
+        }
+      ]
+    },
+    "reading": {
+      "title": "Anna stellt sich vor",
+      "text": "Hallo! Ich heiße Anna. Ich komme aus Österreich, aber ich wohne in Berlin. Ich bin Studentin. Und du? Wie heißt du?",
+      "en": "Hello! My name is Anna. I come from Austria, but I live in Berlin. I am a student. And you? What's your name?",
+      "question": {
+        "q": "Wo wohnt Anna?",
+        "options": [
+          "in Berlin",
+          "in Österreich",
+          "in Wien"
+        ],
+        "answer": "in Berlin"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich",
+        "after": "Anna.",
+        "options": [
+          "bin",
+          "bist",
+          "ist"
+        ],
+        "answer": "bin",
+        "en": "I am Anna."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Wie",
+          "heißt",
+          "du?"
+        ],
+        "en": "What's your name?"
+      },
+      {
+        "type": "fill",
+        "before": "Du",
+        "after": "aus Italien.",
+        "options": [
+          "kommst",
+          "komme",
+          "kommt"
+        ],
+        "answer": "kommst",
+        "en": "You come from Italy."
+      }
+    ]
+  },
+  {
+    "id": "a1-2",
+    "level": "A1",
+    "n": 2,
+    "title": "Family",
+    "titleDe": "Die Familie",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "die Mutter",
+        "en": "the mother"
+      },
+      {
+        "de": "der Vater",
+        "en": "the father"
+      },
+      {
+        "de": "der Bruder",
+        "en": "the brother"
+      },
+      {
+        "de": "die Schwester",
+        "en": "the sister"
+      },
+      {
+        "de": "das Kind",
+        "en": "the child"
+      },
+      {
+        "de": "die Familie",
+        "en": "the family"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Hast du Geschwister?",
+        "en": "Do you have siblings?"
+      },
+      {
+        "de": "Das ist meine Mutter.",
+        "en": "This is my mother."
+      },
+      {
+        "de": "Ich habe einen Bruder.",
+        "en": "I have a brother."
+      }
+    ],
+    "grammar": {
+      "title": "Possessive articles: mein, dein",
+      "points": [
+        "Masculine & neuter nouns: mein / dein (mein Vater, mein Kind).",
+        "Feminine & plural: meine / deine (meine Mutter, meine Eltern).",
+        "haben: ich habe, du hast, er hat."
+      ],
+      "examples": [
+        {
+          "de": "Das ist mein Bruder.",
+          "en": "This is my brother."
+        },
+        {
+          "de": "Deine Schwester ist nett.",
+          "en": "Your sister is nice."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Meine Familie",
+      "text": "Meine Familie ist klein. Mein Vater heißt Peter, meine Mutter heißt Sabine. Ich habe eine Schwester. Sie ist zehn Jahre alt. Wir haben auch eine Katze.",
+      "en": "My family is small. My father is called Peter, my mother Sabine. I have a sister. She is ten years old. We also have a cat.",
+      "question": {
+        "q": "Wie alt ist die Schwester?",
+        "options": [
+          "zehn",
+          "zwölf",
+          "acht"
+        ],
+        "answer": "zehn"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Das ist",
+        "after": "Schwester.",
+        "options": [
+          "meine",
+          "mein",
+          "meinen"
+        ],
+        "answer": "meine",
+        "en": "This is my sister."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Ich",
+          "habe",
+          "zwei",
+          "Kinder."
+        ],
+        "en": "I have two children."
+      },
+      {
+        "type": "fill",
+        "before": "Er",
+        "after": "eine Katze.",
+        "options": [
+          "hat",
+          "habe",
+          "hast"
+        ],
+        "answer": "hat",
+        "en": "He has a cat."
+      }
+    ]
+  },
+  {
+    "id": "a1-3",
+    "level": "A1",
+    "n": 3,
+    "title": "Food & drink",
+    "titleDe": "Essen & Trinken",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "das Brot",
+        "en": "the bread"
+      },
+      {
+        "de": "der Apfel",
+        "en": "the apple"
+      },
+      {
+        "de": "das Wasser",
+        "en": "the water"
+      },
+      {
+        "de": "der Kaffee",
+        "en": "the coffee"
+      },
+      {
+        "de": "der Käse",
+        "en": "the cheese"
+      },
+      {
+        "de": "die Milch",
+        "en": "the milk"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich möchte einen Kaffee, bitte.",
+        "en": "I'd like a coffee, please."
+      },
+      {
+        "de": "Was kostet das?",
+        "en": "How much is that?"
+      },
+      {
+        "de": "Die Rechnung, bitte.",
+        "en": "The bill, please."
+      }
+    ],
+    "grammar": {
+      "title": "Accusative case with ein",
+      "points": [
+        "The direct object takes the accusative.",
+        "Only masculine changes: ein → einen, der → den.",
+        "Feminine (eine) and neuter (ein) stay the same."
+      ],
+      "examples": [
+        {
+          "de": "Ich esse einen Apfel.",
+          "en": "I eat an apple."
+        },
+        {
+          "de": "Ich trinke eine Milch.",
+          "en": "I drink a milk."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Im Café",
+      "text": "Tom geht ins Café. Er bestellt einen Kaffee und ein Brot mit Käse. Der Kaffee ist heiß und gut. Am Ende sagt er: \"Die Rechnung, bitte!\"",
+      "en": "Tom goes to the café. He orders a coffee and a bread with cheese. The coffee is hot and good. At the end he says: 'The bill, please!'",
+      "question": {
+        "q": "Was bestellt Tom?",
+        "options": [
+          "Kaffee und Brot",
+          "Tee und Kuchen",
+          "Wasser und Apfel"
+        ],
+        "answer": "Kaffee und Brot"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich möchte",
+        "after": "Apfel.",
+        "options": [
+          "einen",
+          "ein",
+          "eine"
+        ],
+        "answer": "einen",
+        "en": "I'd like an apple."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Ich",
+          "trinke",
+          "gern",
+          "Wasser."
+        ],
+        "en": "I like to drink water."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Die Rechnung, bitte\" means…",
+        "options": [
+          "The bill, please",
+          "The menu, please",
+          "A table, please"
+        ],
+        "answer": "The bill, please"
+      }
+    ]
+  },
+  {
+    "id": "a1-4",
+    "level": "A1",
+    "n": 4,
+    "title": "Daily routine & time",
+    "titleDe": "Der Alltag",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "der Morgen",
+        "en": "the morning"
+      },
+      {
+        "de": "die Uhr",
+        "en": "the clock / o'clock"
+      },
+      {
+        "de": "die Woche",
+        "en": "the week"
+      },
+      {
+        "de": "heute",
+        "en": "today"
+      },
+      {
+        "de": "morgen",
+        "en": "tomorrow"
+      },
+      {
+        "de": "arbeiten",
+        "en": "to work"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Wie spät ist es?",
+        "en": "What time is it?"
+      },
+      {
+        "de": "Es ist acht Uhr.",
+        "en": "It is eight o'clock."
+      },
+      {
+        "de": "Ich stehe um sieben Uhr auf.",
+        "en": "I get up at seven."
+      }
+    ],
+    "grammar": {
+      "title": "Verb in second position; separable verbs",
+      "points": [
+        "In a statement, the conjugated verb is always the 2nd element.",
+        "If you start with a time word, the subject moves after the verb: Heute arbeite ich.",
+        "Separable verbs split: aufstehen → Ich stehe … auf."
+      ],
+      "examples": [
+        {
+          "de": "Morgen fahre ich nach Hamburg.",
+          "en": "Tomorrow I'm going to Hamburg."
+        },
+        {
+          "de": "Er kauft im Supermarkt ein.",
+          "en": "He shops at the supermarket."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Ein Tag von Jonas",
+      "text": "Jonas steht um sechs Uhr auf. Er trinkt einen Kaffee und fährt zur Arbeit. Er arbeitet bis fünf Uhr. Am Abend kocht er und liest ein Buch.",
+      "en": "Jonas gets up at six. He drinks a coffee and drives to work. He works until five. In the evening he cooks and reads a book.",
+      "question": {
+        "q": "Wann steht Jonas auf?",
+        "options": [
+          "um sechs Uhr",
+          "um fünf Uhr",
+          "um sieben Uhr"
+        ],
+        "answer": "um sechs Uhr"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich",
+        "after": "um sieben Uhr auf.",
+        "options": [
+          "stehe",
+          "stehst",
+          "aufstehe"
+        ],
+        "answer": "stehe",
+        "en": "I get up at seven."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Heute",
+          "arbeite",
+          "ich",
+          "nicht."
+        ],
+        "en": "Today I'm not working."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "Morgen ich fahre nach Bonn.",
+          "Morgen fahre ich nach Bonn.",
+          "Morgen nach Bonn ich fahre."
+        ],
+        "answer": "Morgen fahre ich nach Bonn."
+      }
+    ]
+  },
+  {
+    "id": "a1-5",
+    "level": "A1",
+    "n": 5,
+    "title": "Home & rooms",
+    "titleDe": "Haus & Wohnung",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "das Haus",
+        "en": "the house"
+      },
+      {
+        "de": "die Wohnung",
+        "en": "the apartment"
+      },
+      {
+        "de": "das Zimmer",
+        "en": "the room"
+      },
+      {
+        "de": "die Küche",
+        "en": "the kitchen"
+      },
+      {
+        "de": "das Bad",
+        "en": "the bathroom"
+      },
+      {
+        "de": "das Schlafzimmer",
+        "en": "the bedroom"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Wo wohnst du?",
+        "en": "Where do you live?"
+      },
+      {
+        "de": "Ich wohne in einer Wohnung.",
+        "en": "I live in an apartment."
+      },
+      {
+        "de": "Das ist meine Küche.",
+        "en": "This is my kitchen."
+      }
+    ],
+    "grammar": {
+      "title": "Articles and possessives",
+      "points": [
+        "Masculine nouns use der: der Tisch.",
+        "Feminine nouns use die: die Küche.",
+        "Neuter nouns use das: das Zimmer.",
+        "mein becomes meine with feminine nouns: meine Küche."
+      ],
+      "examples": [
+        {
+          "de": "Mein Zimmer ist klein.",
+          "en": "My room is small."
+        },
+        {
+          "de": "Meine Wohnung ist schön.",
+          "en": "My apartment is nice."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Meine Wohnung",
+      "text": "Ich wohne in einer kleinen Wohnung. Meine Wohnung hat drei Zimmer: ein Schlafzimmer, ein Wohnzimmer und eine Küche. Das Bad ist klein, aber schön.",
+      "en": "I live in a small apartment. My apartment has three rooms: a bedroom, a living room and a kitchen. The bathroom is small but nice.",
+      "question": {
+        "q": "Wie viele Zimmer hat die Wohnung?",
+        "options": [
+          "drei",
+          "zwei",
+          "vier"
+        ],
+        "answer": "drei"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Das ist",
+        "after": "Küche.",
+        "options": [
+          "meine",
+          "mein",
+          "meinen"
+        ],
+        "answer": "meine",
+        "en": "This is my kitchen."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Mein",
+          "Zimmer",
+          "ist",
+          "klein."
+        ],
+        "en": "My room is small."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which article is correct?",
+        "options": [
+          "die Küche",
+          "der Küche",
+          "das Küche"
+        ],
+        "answer": "die Küche"
+      }
+    ]
+  },
+  {
+    "id": "a1-6",
+    "level": "A1",
+    "n": 6,
+    "title": "Hobbies & free time",
+    "titleDe": "Hobbys & Freizeit",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "lesen",
+        "en": "to read"
+      },
+      {
+        "de": "schwimmen",
+        "en": "to swim"
+      },
+      {
+        "de": "tanzen",
+        "en": "to dance"
+      },
+      {
+        "de": "spielen",
+        "en": "to play"
+      },
+      {
+        "de": "die Musik",
+        "en": "the music"
+      },
+      {
+        "de": "das Wochenende",
+        "en": "the weekend"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Was machst du gern?",
+        "en": "What do you like doing?"
+      },
+      {
+        "de": "Ich lese gern.",
+        "en": "I like reading."
+      },
+      {
+        "de": "Ich spiele gern Fußball.",
+        "en": "I like playing football."
+      }
+    ],
+    "grammar": {
+      "title": "Using gern",
+      "points": [
+        "gern means that you like doing something.",
+        "gern usually comes after the conjugated verb.",
+        "Regular verbs change their endings according to the subject."
+      ],
+      "examples": [
+        {
+          "de": "Ich lese gern.",
+          "en": "I like reading."
+        },
+        {
+          "de": "Wir spielen gern Fußball.",
+          "en": "We like playing football."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Meine Hobbys",
+      "text": "In meiner Freizeit lese ich gern Bücher. Am Wochenende spiele ich Fußball mit meinen Freunden. Meine Schwester schwimmt gern und mein Bruder tanzt gern.",
+      "en": "In my free time I like reading books. At the weekend I play football with my friends. My sister likes swimming and my brother likes dancing.",
+      "question": {
+        "q": "Was macht die Person am Wochenende?",
+        "options": [
+          "Sie spielt Fußball.",
+          "Sie schwimmt.",
+          "Sie tanzt."
+        ],
+        "answer": "Sie spielt Fußball."
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich",
+        "after": "gern Bücher.",
+        "options": [
+          "lese",
+          "liest",
+          "lesen"
+        ],
+        "answer": "lese",
+        "en": "I like reading books."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Ich",
+          "spiele",
+          "gern",
+          "Fußball."
+        ],
+        "en": "I like playing football."
+      },
+      {
+        "type": "mc",
+        "prompt": "What does gern mean?",
+        "options": [
+          "like to",
+          "must",
+          "cannot"
+        ],
+        "answer": "like to"
+      }
+    ]
+  },
+  {
+    "id": "a1-7",
+    "level": "A1",
+    "n": 7,
+    "title": "Weather",
+    "titleDe": "Das Wetter",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "sonnig",
+        "en": "sunny"
+      },
+      {
+        "de": "kalt",
+        "en": "cold"
+      },
+      {
+        "de": "warm",
+        "en": "warm"
+      },
+      {
+        "de": "heiß",
+        "en": "hot"
+      },
+      {
+        "de": "regnerisch",
+        "en": "rainy"
+      },
+      {
+        "de": "der Schnee",
+        "en": "the snow"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Wie ist das Wetter?",
+        "en": "How is the weather?"
+      },
+      {
+        "de": "Es ist kalt.",
+        "en": "It is cold."
+      },
+      {
+        "de": "Heute ist es sonnig.",
+        "en": "It is sunny today."
+      },
+      {
+        "de": "Es regnet.",
+        "en": "It is raining."
+      }
+    ],
+    "grammar": {
+      "title": "Weather expressions with es",
+      "points": [
+        "Use es ist + adjective to describe the weather.",
+        "Es is used as the subject in many weather expressions.",
+        "The verb sein is conjugated: Es ist."
+      ],
+      "examples": [
+        {
+          "de": "Es ist heute warm.",
+          "en": "It is warm today."
+        },
+        {
+          "de": "Es ist kalt.",
+          "en": "It is cold."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Das Wetter heute",
+      "text": "Heute ist das Wetter schön. Am Morgen ist es kalt, aber am Nachmittag ist es warm und sonnig. Es regnet nicht.",
+      "en": "The weather is nice today. In the morning it is cold, but in the afternoon it is warm and sunny. It is not raining.",
+      "question": {
+        "q": "Wie ist das Wetter am Nachmittag?",
+        "options": [
+          "warm und sonnig",
+          "kalt und regnerisch",
+          "heiß und regnerisch"
+        ],
+        "answer": "warm und sonnig"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Heute",
+        "after": "es sonnig.",
+        "options": [
+          "ist",
+          "sind",
+          "bist"
+        ],
+        "answer": "ist",
+        "en": "Today it is sunny."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Es",
+          "ist",
+          "heute",
+          "warm."
+        ],
+        "en": "It is warm today."
+      },
+      {
+        "type": "mc",
+        "prompt": "What does \"Es regnet\" mean?",
+        "options": [
+          "It is raining.",
+          "It is snowing.",
+          "It is sunny."
+        ],
+        "answer": "It is raining."
+      }
+    ]
+  },
+  {
+    "id": "a1-8",
+    "level": "A1",
+    "n": 8,
+    "title": "City & directions",
+    "titleDe": "Stadt & Wegbeschreibung",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "die Stadt",
+        "en": "the city"
+      },
+      {
+        "de": "die Straße",
+        "en": "the street"
+      },
+      {
+        "de": "der Bahnhof",
+        "en": "the train station"
+      },
+      {
+        "de": "der Supermarkt",
+        "en": "the supermarket"
+      },
+      {
+        "de": "links",
+        "en": "left"
+      },
+      {
+        "de": "rechts",
+        "en": "right"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the train station?"
+      },
+      {
+        "de": "Gehen Sie geradeaus.",
+        "en": "Go straight ahead."
+      },
+      {
+        "de": "Gehen Sie nach links.",
+        "en": "Go to the left."
+      },
+      {
+        "de": "Ich gehe zum Supermarkt.",
+        "en": "I am going to the supermarket."
+      }
+    ],
+    "grammar": {
+      "title": "Directions with zu",
+      "points": [
+        "zu is used when going to a person or place.",
+        "zu + dem becomes zum.",
+        "zu + der becomes zur."
+      ],
+      "examples": [
+        {
+          "de": "Ich gehe zum Bahnhof.",
+          "en": "I am going to the train station."
+        },
+        {
+          "de": "Wir gehen zur Schule.",
+          "en": "We are going to school."
+        }
+      ]
+    },
+    "reading": {
+      "title": "In der Stadt",
+      "text": "Paul ist in der Stadt. Er möchte zum Bahnhof. Zuerst geht er geradeaus. Dann geht er nach rechts. Der Bahnhof ist neben dem Supermarkt.",
+      "en": "Paul is in the city. He wants to go to the train station. First he goes straight ahead. Then he goes to the right. The train station is next to the supermarket.",
+      "question": {
+        "q": "Wohin möchte Paul?",
+        "options": [
+          "zum Bahnhof",
+          "zum Supermarkt",
+          "zur Schule"
+        ],
+        "answer": "zum Bahnhof"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich gehe",
+        "after": "Bahnhof.",
+        "options": [
+          "zum",
+          "zur",
+          "zu den"
+        ],
+        "answer": "zum",
+        "en": "I am going to the train station."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Gehen",
+          "Sie",
+          "geradeaus."
+        ],
+        "en": "Go straight ahead."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which word means \"right\"?",
+        "options": [
+          "links",
+          "rechts",
+          "geradeaus"
+        ],
+        "answer": "rechts"
+      }
+    ]
+  },
+  {
+    "id": "a1-9",
+    "level": "A1",
+    "n": 9,
+    "title": "Days, months & dates",
+    "titleDe": "Tage, Monate & Datum",
+    "focus": "vocabulary",
+    "vocab": [
+      {
+        "de": "Montag",
+        "en": "Monday"
+      },
+      {
+        "de": "Dienstag",
+        "en": "Tuesday"
+      },
+      {
+        "de": "Mittwoch",
+        "en": "Wednesday"
+      },
+      {
+        "de": "Donnerstag",
+        "en": "Thursday"
+      },
+      {
+        "de": "Freitag",
+        "en": "Friday"
+      },
+      {
+        "de": "Samstag",
+        "en": "Saturday"
+      },
+      {
+        "de": "Sonntag",
+        "en": "Sunday"
+      },
+      {
+        "de": "Januar",
+        "en": "January"
+      },
+      {
+        "de": "Februar",
+        "en": "February"
+      },
+      {
+        "de": "März",
+        "en": "March"
+      },
+      {
+        "de": "April",
+        "en": "April"
+      },
+      {
+        "de": "Mai",
+        "en": "May"
+      },
+      {
+        "de": "Juni",
+        "en": "June"
+      },
+      {
+        "de": "Juli",
+        "en": "July"
+      },
+      {
+        "de": "August",
+        "en": "August"
+      },
+      {
+        "de": "September",
+        "en": "September"
+      },
+      {
+        "de": "Oktober",
+        "en": "October"
+      },
+      {
+        "de": "November",
+        "en": "November"
+      },
+      {
+        "de": "Dezember",
+        "en": "December"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Heute ist Montag.",
+        "en": "Today is Monday."
+      },
+      {
+        "de": "Morgen ist Dienstag.",
+        "en": "Tomorrow is Tuesday."
+      },
+      {
+        "de": "Gestern war Sonntag.",
+        "en": "Yesterday was Sunday."
+      },
+      {
+        "de": "Mein Geburtstag ist im Mai.",
+        "en": "My birthday is in May."
+      },
+      {
+        "de": "Heute ist der zehnte Mai.",
+        "en": "Today is the tenth of May."
+      },
+      {
+        "de": "Welcher Tag ist heute?",
+        "en": "What day is it today?"
+      },
+      {
+        "de": "Wann hast du Geburtstag?",
+        "en": "When is your birthday?"
+      }
+    ],
+    "grammar": {
+      "title": "Days and dates",
+      "points": [
+        "Days of the week are masculine: der Montag, der Dienstag, der Mittwoch.",
+        "Use am + day to say when something happens: am Montag.",
+        "Use im + month to say when something happens: im Mai.",
+        "Dates commonly use der + ordinal number + month: der zehnte Mai."
+      ],
+      "examples": [
+        {
+          "de": "Ich arbeite am Montag.",
+          "en": "I work on Monday."
+        },
+        {
+          "de": "Wir treffen uns am Freitag.",
+          "en": "We are meeting on Friday."
+        },
+        {
+          "de": "Ich habe im Juli Urlaub.",
+          "en": "I have vacation in July."
+        },
+        {
+          "de": "Heute ist der dritte März.",
+          "en": "Today is the third of March."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Eine Woche und ein Geburtstag",
+      "text": "Anna arbeitet von Montag bis Freitag. Am Samstag hat sie frei. Am Sonntag besucht sie ihre Familie. Ihr Geburtstag ist im August. Dieses Jahr ist ihr Geburtstag am zehnten August. Sie macht eine Party mit ihren Freunden.",
+      "en": "Anna works from Monday to Friday. On Saturday she is off. On Sunday she visits her family. Her birthday is in August. This year her birthday is on the tenth of August. She is having a party with her friends.",
+      "question": {
+        "q": "Wann hat Anna Geburtstag?",
+        "options": [
+          "am zehnten August",
+          "am zehnten Mai",
+          "am zehnten Dezember"
+        ],
+        "answer": "am zehnten August"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich arbeite",
+        "after": "Montag.",
+        "options": [
+          "am",
+          "im",
+          "in"
+        ],
+        "answer": "am",
+        "en": "I work on Monday."
+      },
+      {
+        "type": "fill",
+        "before": "Mein Geburtstag ist",
+        "after": "Juni.",
+        "options": [
+          "am",
+          "im",
+          "in der"
+        ],
+        "answer": "im",
+        "en": "My birthday is in June."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Heute",
+          "ist",
+          "Montag."
+        ],
+        "en": "Today is Monday."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Ich",
+          "habe",
+          "im",
+          "August",
+          "Urlaub."
+        ],
+        "en": "I have vacation in August."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which word means \"Wednesday\"?",
+        "options": [
+          "Dienstag",
+          "Mittwoch",
+          "Donnerstag"
+        ],
+        "answer": "Mittwoch"
+      },
+      {
+        "type": "mc",
+        "prompt": "Which word means \"October\"?",
+        "options": [
+          "September",
+          "Oktober",
+          "November"
+        ],
+        "answer": "Oktober"
+      },
+      {
+        "type": "mc",
+        "prompt": "Which word means \"tomorrow\"?",
+        "options": [
+          "gestern",
+          "heute",
+          "morgen"
+        ],
+        "answer": "morgen"
+      },
+      {
+        "type": "match",
+        "pairs": [
+          {
+            "de": "Montag",
+            "en": "Monday"
+          },
+          {
+            "de": "Freitag",
+            "en": "Friday"
+          },
+          {
+            "de": "Sonntag",
+            "en": "Sunday"
+          },
+          {
+            "de": "März",
+            "en": "March"
+          },
+          {
+            "de": "Dezember",
+            "en": "December"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-1",
+    "level": "A2",
+    "n": 5,
+    "title": "Travel",
+    "titleDe": "Reisen",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "der Bahnhof",
+        "en": "the train station"
+      },
+      {
+        "de": "die Reise",
+        "en": "the trip"
+      },
+      {
+        "de": "die Fahrkarte",
+        "en": "the ticket"
+      },
+      {
+        "de": "der Zug",
+        "en": "the train"
+      },
+      {
+        "de": "das Hotel",
+        "en": "the hotel"
+      },
+      {
+        "de": "der Koffer",
+        "en": "the suitcase"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Wann fährt der nächste Zug nach Köln?",
+        "en": "When does the next train to Cologne leave?"
+      },
+      {
+        "de": "Ich habe ein Zimmer reserviert.",
+        "en": "I have booked a room."
+      },
+      {
+        "de": "Einmal hin und zurück, bitte.",
+        "en": "A return ticket, please."
+      }
+    ],
+    "grammar": {
+      "title": "The Perfekt (spoken past)",
+      "points": [
+        "Form: haben/sein + Partizip II at the end.",
+        "Verbs of movement or change of state use sein: fahren, gehen, fliegen.",
+        "Most other verbs use haben: Ich habe gebucht."
+      ],
+      "examples": [
+        {
+          "de": "Wir sind nach Wien gefahren.",
+          "en": "We went to Vienna."
+        },
+        {
+          "de": "Ich habe die Fahrkarte gekauft.",
+          "en": "I bought the ticket."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Ein Wochenende in Hamburg",
+      "text": "Letztes Wochenende bin ich mit dem Zug nach Hamburg gefahren. Ich habe ein kleines Hotel am Hafen gebucht. Am Samstag habe ich Fischbrötchen gegessen und bin viel spazieren gegangen.",
+      "en": "Last weekend I took the train to Hamburg. I booked a small hotel at the harbour. On Saturday I ate fish rolls and went for lots of walks.",
+      "question": {
+        "q": "Wie ist die Person nach Hamburg gereist?",
+        "options": [
+          "mit dem Zug",
+          "mit dem Auto",
+          "mit dem Flugzeug"
+        ],
+        "answer": "mit dem Zug"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Wir",
+        "after": "nach Wien gefahren.",
+        "options": [
+          "sind",
+          "haben",
+          "werden"
+        ],
+        "answer": "sind",
+        "en": "We went to Vienna."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Ich",
+          "bin",
+          "mit",
+          "dem",
+          "Zug",
+          "gefahren."
+        ],
+        "en": "I went by train."
+      },
+      {
+        "type": "fill",
+        "before": "Er hat ein Hotel",
+        "after": ".",
+        "options": [
+          "gebucht",
+          "buchen",
+          "bucht"
+        ],
+        "answer": "gebucht",
+        "en": "He booked a hotel."
+      }
+    ]
+  },
+  {
+    "id": "a2-2",
+    "level": "A2",
+    "n": 10,
+    "title": "Health",
+    "titleDe": "Gesundheit",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "der Arzt",
+        "en": "the doctor"
+      },
+      {
+        "de": "der Kopf",
+        "en": "the head"
+      },
+      {
+        "de": "der Bauch",
+        "en": "the belly"
+      },
+      {
+        "de": "krank",
+        "en": "sick"
+      },
+      {
+        "de": "die Apotheke",
+        "en": "the pharmacy"
+      },
+      {
+        "de": "das Fieber",
+        "en": "the fever"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Mir geht es nicht gut.",
+        "en": "I'm not feeling well."
+      },
+      {
+        "de": "Ich habe Kopfschmerzen.",
+        "en": "I have a headache."
+      },
+      {
+        "de": "Gute Besserung!",
+        "en": "Get well soon!"
+      }
+    ],
+    "grammar": {
+      "title": "Modal verbs: müssen, dürfen, sollen, können",
+      "points": [
+        "The modal verb is conjugated in 2nd position; the main verb goes to the end in the infinitive.",
+        "ich/er forms have no ending: ich muss, er muss, ich darf.",
+        "nicht müssen = don't have to; nicht dürfen = must not."
+      ],
+      "examples": [
+        {
+          "de": "Du musst im Bett bleiben.",
+          "en": "You must stay in bed."
+        },
+        {
+          "de": "Sie dürfen nicht rauchen.",
+          "en": "You may not smoke."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Beim Arzt",
+      "text": "Frau Klein hat seit zwei Tagen Fieber und Kopfschmerzen. Der Arzt sagt: \"Sie müssen viel trinken und drei Tage zu Hause bleiben. Sie dürfen nicht arbeiten.\" Danach geht sie in die Apotheke.",
+      "en": "Mrs Klein has had a fever and headache for two days. The doctor says: 'You must drink a lot and stay home for three days. You may not work.' Afterwards she goes to the pharmacy.",
+      "question": {
+        "q": "Was darf Frau Klein nicht?",
+        "options": [
+          "arbeiten",
+          "trinken",
+          "schlafen"
+        ],
+        "answer": "arbeiten"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Du",
+        "after": "im Bett bleiben.",
+        "options": [
+          "musst",
+          "muss",
+          "müssen"
+        ],
+        "answer": "musst",
+        "en": "You must stay in bed."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Ich",
+          "muss",
+          "zum",
+          "Arzt",
+          "gehen."
+        ],
+        "en": "I have to go to the doctor."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Gute Besserung!\" — when do you say it?",
+        "options": [
+          "To someone who is sick",
+          "At a birthday",
+          "When saying goodbye at night"
+        ],
+        "answer": "To someone who is sick"
+      }
+    ]
+  },
+  {
+    "id": "a2-3",
+    "level": "A2",
+    "n": 7,
+    "title": "Shopping & clothes",
+    "titleDe": "Einkaufen",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "die Hose",
+        "en": "the trousers"
+      },
+      {
+        "de": "das Hemd",
+        "en": "the shirt"
+      },
+      {
+        "de": "die Jacke",
+        "en": "the jacket"
+      },
+      {
+        "de": "der Schuh",
+        "en": "the shoe"
+      },
+      {
+        "de": "teuer",
+        "en": "expensive"
+      },
+      {
+        "de": "billig",
+        "en": "cheap"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Kann ich das anprobieren?",
+        "en": "Can I try this on?"
+      },
+      {
+        "de": "Haben Sie das eine Nummer größer?",
+        "en": "Do you have this one size bigger?"
+      },
+      {
+        "de": "Ich nehme es.",
+        "en": "I'll take it."
+      }
+    ],
+    "grammar": {
+      "title": "Dative prepositions and comparatives",
+      "points": [
+        "mit, bei, nach, von, zu, aus, seit always take the dative: dem (m/n), der (f), den (pl).",
+        "Comparative: adjective + -er (+ als): billiger als. Many short adjectives add an umlaut: groß → größer.",
+        "teuer → teurer (the e drops)."
+      ],
+      "examples": [
+        {
+          "de": "Ich fahre mit dem Bus.",
+          "en": "I go by bus."
+        },
+        {
+          "de": "Die Jacke ist teurer als die Hose.",
+          "en": "The jacket is more expensive than the trousers."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Neue Schuhe",
+      "text": "Mia braucht neue Schuhe. Im ersten Geschäft sind die Schuhe sehr teuer. Im zweiten Geschäft findet sie schöne Schuhe, und sie sind billiger. Sie probiert sie an und sagt: \"Ich nehme sie!\"",
+      "en": "Mia needs new shoes. In the first shop the shoes are very expensive. In the second shop she finds nice shoes, and they are cheaper. She tries them on and says: 'I'll take them!'",
+      "question": {
+        "q": "Wo kauft Mia die Schuhe?",
+        "options": [
+          "im zweiten Geschäft",
+          "im ersten Geschäft",
+          "online"
+        ],
+        "answer": "im zweiten Geschäft"
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich fahre mit",
+        "after": "Bus.",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "answer": "dem",
+        "en": "I go by bus."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Die",
+          "Jacke",
+          "ist",
+          "teurer",
+          "als",
+          "die",
+          "Hose."
+        ],
+        "en": "The jacket is more expensive than the trousers."
+      },
+      {
+        "type": "fill",
+        "before": "Das Hemd ist",
+        "after": "als die Jacke.",
+        "options": [
+          "billiger",
+          "billig",
+          "billigste"
+        ],
+        "answer": "billiger",
+        "en": "The shirt is cheaper than the jacket."
+      }
+    ]
+  },
+  {
+    "id": "b1-1",
+    "level": "B1",
+    "n": 8,
+    "title": "Work & applications",
+    "titleDe": "Arbeit & Bewerbung",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "die Bewerbung",
+        "en": "the application"
+      },
+      {
+        "de": "der Lebenslauf",
+        "en": "the CV"
+      },
+      {
+        "de": "die Erfahrung",
+        "en": "the experience"
+      },
+      {
+        "de": "sich bewerben um",
+        "en": "to apply for"
+      },
+      {
+        "de": "die Stelle",
+        "en": "the position / job"
+      },
+      {
+        "de": "das Gehalt",
+        "en": "the salary"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich bewerbe mich um die Stelle als Grafikerin.",
+        "en": "I'm applying for the position as a graphic designer."
+      },
+      {
+        "de": "Ich freue mich auf Ihre Antwort.",
+        "en": "I look forward to your reply."
+      },
+      {
+        "de": "Mit freundlichen Grüßen",
+        "en": "Kind regards"
+      }
+    ],
+    "grammar": {
+      "title": "Subordinate clauses with weil and dass",
+      "points": [
+        "weil (because) and dass (that) send the conjugated verb to the end.",
+        "A comma always separates main and subordinate clause.",
+        "With modal verbs: …, weil ich arbeiten möchte."
+      ],
+      "examples": [
+        {
+          "de": "Ich lerne Deutsch, weil ich in Wien arbeiten möchte.",
+          "en": "I learn German because I want to work in Vienna."
+        },
+        {
+          "de": "Ich glaube, dass er recht hat.",
+          "en": "I think that he is right."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Eine Bewerbung",
+      "text": "Sehr geehrte Damen und Herren, ich bewerbe mich um die Stelle als Grafikerin. Ich habe fünf Jahre Erfahrung in einer Agentur. Ich möchte wechseln, weil ich neue Projekte suche. Ich freue mich auf Ihre Antwort.",
+      "en": "Dear Sir or Madam, I am applying for the position as a graphic designer. I have five years of experience at an agency. I'd like to change because I'm looking for new projects. I look forward to your reply.",
+      "question": {
+        "q": "Warum möchte sie wechseln?",
+        "options": [
+          "Sie sucht neue Projekte.",
+          "Sie möchte mehr Gehalt.",
+          "Sie zieht um."
+        ],
+        "answer": "Sie sucht neue Projekte."
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich lerne Deutsch, weil ich in Deutschland",
+        "after": "möchte.",
+        "options": [
+          "arbeiten",
+          "arbeite",
+          "gearbeitet"
+        ],
+        "answer": "arbeiten",
+        "en": "…because I want to work in Germany."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "er",
+          "recht",
+          "hat."
+        ],
+        "en": "I think that he is right."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which ending fits a formal letter?",
+        "options": [
+          "Mit freundlichen Grüßen",
+          "Bis bald!",
+          "Tschüss"
+        ],
+        "answer": "Mit freundlichen Grüßen"
+      }
+    ]
+  },
+  {
+    "id": "b1-2",
+    "level": "B1",
+    "n": 9,
+    "title": "Opinions & media",
+    "titleDe": "Meinungen",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "die Meinung",
+        "en": "the opinion"
+      },
+      {
+        "de": "der Grund",
+        "en": "the reason"
+      },
+      {
+        "de": "trotzdem",
+        "en": "nevertheless"
+      },
+      {
+        "de": "die Nachricht",
+        "en": "the news / message"
+      },
+      {
+        "de": "der Vorteil",
+        "en": "the advantage"
+      },
+      {
+        "de": "der Nachteil",
+        "en": "the disadvantage"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Meiner Meinung nach…",
+        "en": "In my opinion…"
+      },
+      {
+        "de": "Ich bin dagegen.",
+        "en": "I'm against it."
+      },
+      {
+        "de": "Das stimmt nicht ganz.",
+        "en": "That's not quite right."
+      }
+    ],
+    "grammar": {
+      "title": "Concessive connectors: trotzdem vs. obwohl",
+      "points": [
+        "trotzdem is an adverb: it takes position 1 and the verb follows directly (Es regnet, trotzdem gehen wir).",
+        "obwohl starts a subordinate clause: verb to the end (obwohl es regnet).",
+        "deshalb (therefore) works like trotzdem."
+      ],
+      "examples": [
+        {
+          "de": "Es regnet, trotzdem gehen wir spazieren.",
+          "en": "It's raining, nevertheless we go for a walk."
+        },
+        {
+          "de": "Obwohl es teuer ist, kaufe ich es.",
+          "en": "Although it's expensive, I buy it."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Soziale Medien",
+      "text": "Soziale Medien haben viele Vorteile: Man bekommt schnell Nachrichten und bleibt mit Freunden in Kontakt. Ein großer Nachteil ist aber, dass man viel Zeit verliert. Meiner Meinung nach sollte man sie bewusst nutzen.",
+      "en": "Social media has many advantages: you get news quickly and stay in touch with friends. A big disadvantage, however, is that you lose a lot of time. In my opinion one should use them consciously.",
+      "question": {
+        "q": "Welcher Nachteil wird genannt?",
+        "options": [
+          "Man verliert viel Zeit.",
+          "Die Nachrichten sind falsch.",
+          "Es ist teuer."
+        ],
+        "answer": "Man verliert viel Zeit."
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Es regnet,",
+        "after": "gehen wir spazieren.",
+        "options": [
+          "trotzdem",
+          "obwohl",
+          "weil"
+        ],
+        "answer": "trotzdem",
+        "en": "It's raining, nevertheless we go for a walk."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Obwohl",
+          "es",
+          "regnet,",
+          "gehen",
+          "wir",
+          "spazieren."
+        ],
+        "en": "Although it's raining, we go for a walk."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "Obwohl er müde ist, arbeitet er.",
+          "Obwohl er ist müde, arbeitet er.",
+          "Obwohl er müde ist, er arbeitet."
+        ],
+        "answer": "Obwohl er müde ist, arbeitet er."
+      }
+    ]
+  },
+  {
+    "id": "b1-3",
+    "level": "B1",
+    "n": 10,
+    "title": "Environment & society",
+    "titleDe": "Umwelt",
+    "focus": "mixed",
+    "vocab": [
+      {
+        "de": "die Umwelt",
+        "en": "the environment"
+      },
+      {
+        "de": "der Müll",
+        "en": "the rubbish"
+      },
+      {
+        "de": "die Angst",
+        "en": "the fear"
+      },
+      {
+        "de": "die Zukunft",
+        "en": "the future"
+      },
+      {
+        "de": "schützen",
+        "en": "to protect"
+      },
+      {
+        "de": "die Gesellschaft",
+        "en": "the society"
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Man sollte mehr recyceln.",
+        "en": "One should recycle more."
+      },
+      {
+        "de": "Ich mache mir Sorgen um die Zukunft.",
+        "en": "I'm worried about the future."
+      },
+      {
+        "de": "Darüber wird viel diskutiert.",
+        "en": "That is discussed a lot."
+      }
+    ],
+    "grammar": {
+      "title": "Passive voice and reflexive verbs with prepositions",
+      "points": [
+        "Passive: werden + Partizip II (Der Müll wird getrennt).",
+        "Reflexive verbs often have a fixed preposition: sich freuen auf (future), sich freuen über (present/past), sich interessieren für.",
+        "The reflexive pronoun follows the person: ich freue mich, du freust dich."
+      ],
+      "examples": [
+        {
+          "de": "In Deutschland wird der Müll getrennt.",
+          "en": "In Germany rubbish is separated."
+        },
+        {
+          "de": "Ich freue mich auf den Urlaub.",
+          "en": "I'm looking forward to the holiday."
+        }
+      ]
+    },
+    "reading": {
+      "title": "Müll trennen",
+      "text": "In Deutschland wird der Müll getrennt: Papier, Plastik, Glas und Bio-Müll kommen in verschiedene Tonnen. Viele Menschen machen sich Sorgen um die Umwelt. Deshalb kaufen sie weniger Plastik und fahren öfter Fahrrad.",
+      "en": "In Germany rubbish is separated: paper, plastic, glass and organic waste go into different bins. Many people worry about the environment. That's why they buy less plastic and cycle more often.",
+      "question": {
+        "q": "Was machen viele Menschen für die Umwelt?",
+        "options": [
+          "Sie kaufen weniger Plastik.",
+          "Sie fahren mehr Auto.",
+          "Sie trennen keinen Müll."
+        ],
+        "answer": "Sie kaufen weniger Plastik."
+      }
+    },
+    "extra": [
+      {
+        "type": "fill",
+        "before": "Ich freue mich",
+        "after": "deine Antwort.",
+        "options": [
+          "auf",
+          "über",
+          "für",
+          "an"
+        ],
+        "answer": "auf",
+        "en": "I'm looking forward to your reply."
+      },
+      {
+        "type": "order",
+        "words": [
+          "Der",
+          "Müll",
+          "wird",
+          "getrennt."
+        ],
+        "en": "The rubbish is separated."
+      },
+      {
+        "type": "fill",
+        "before": "Die Umwelt muss",
+        "after": "werden.",
+        "options": [
+          "geschützt",
+          "schützen",
+          "schützt"
+        ],
+        "answer": "geschützt",
+        "en": "The environment must be protected."
+      }
+    ]
+  }
+]

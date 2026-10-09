@@ -1,0 +1,128 @@
+{
+  "A1": [
+    {
+      "de": "APFEL",
+      "en": "apple"
+    },
+    {
+      "de": "KATZE",
+      "en": "cat"
+    },
+    {
+      "de": "VATER",
+      "en": "father"
+    },
+    {
+      "de": "TISCH",
+      "en": "table"
+    },
+    {
+      "de": "HALLO",
+      "en": "hello"
+    },
+    {
+      "de": "STUHL",
+      "en": "chair"
+    },
+    {
+      "de": "BRIEF",
+      "en": "letter"
+    },
+    {
+      "de": "MILCH",
+      "en": "milk"
+    },
+    {
+      "de": "WOCHE",
+      "en": "week"
+    },
+    {
+      "de": "ABEND",
+      "en": "evening"
+    }
+  ],
+  "A2": [
+    {
+      "de": "REISE",
+      "en": "trip"
+    },
+    {
+      "de": "KARTE",
+      "en": "card / ticket"
+    },
+    {
+      "de": "HOTEL",
+      "en": "hotel"
+    },
+    {
+      "de": "KÜCHE",
+      "en": "kitchen"
+    },
+    {
+      "de": "FRAGE",
+      "en": "question"
+    },
+    {
+      "de": "JACKE",
+      "en": "jacket"
+    },
+    {
+      "de": "KRANK",
+      "en": "sick"
+    },
+    {
+      "de": "TEUER",
+      "en": "expensive"
+    },
+    {
+      "de": "SCHUH",
+      "en": "shoe"
+    },
+    {
+      "de": "STADT",
+      "en": "city"
+    }
+  ],
+  "B1": [
+    {
+      "de": "ANGST",
+      "en": "fear"
+    },
+    {
+      "de": "GRUND",
+      "en": "reason"
+    },
+    {
+      "de": "KRAFT",
+      "en": "strength"
+    },
+    {
+      "de": "STAAT",
+      "en": "state"
+    },
+    {
+      "de": "ZWECK",
+      "en": "purpose"
+    },
+    {
+      "de": "LEBEN",
+      "en": "life"
+    },
+    {
+      "de": "THEMA",
+      "en": "topic"
+    },
+    {
+      "de": "ZWEIG",
+      "en": "branch"
+    },
+    {
+      "de": "KLIMA",
+      "en": "climate"
+    },
+    {
+      "de": "RECHT",
+      "en": "right / law"
+    }
+  ]
+}
